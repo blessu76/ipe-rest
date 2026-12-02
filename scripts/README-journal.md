@@ -1,4 +1,4 @@
-# Adding a journal post (daily — one post a day, at a random time between 10:00 and 11:00 KST) — checklist
+# Adding a journal post — manual checklist
 
 1. `cp scripts/journal-post-template.html scripts/journal_src/YYYY-MM-DD-slug.html` (a SOURCE — not served; the pages are generated). Set `ipe:original` (en|ko) to the language you wrote it in.
 2. Replace every `YYYY-MM-DD`, `slug`, `TODO` (title EN/KO, description EN/KO, excerpt EN/KO, keywords, abstract EN/KO, EN+KO prose).
@@ -34,12 +34,60 @@
 
 `journal_sync.py` also writes `journal/feed.xml` (RSS 2.0, English, posts with datePublished <= today KST, newest first; not in the sitemap). The slug `feed` is reserved. Every journal/home/info page carries `<link rel="alternate" type="application/rss+xml">`. A post dated in the future appears in the feed (and `--check` goes stale) on its day — rerun the sync then.
 
-## Draft queue (`scripts/journal_queue/<slug>/`) — undated drafts, never served
+## Legacy tracked drafts (`scripts/journal_queue/<slug>/`)
 
-`source.html` (EN+KO, still carrying `YYYY-MM-DD` / `HH:MM`, no `ipe:copy-review`) + `i18n/<lang>.json` for the other 10 live languages (ja zh-Hant es pt fr de id th vi tr — `pt.json` is pt-BR, the legacy file code). Nothing reads this folder: not the sync, sitemap, feed or home cards. `tests/test_journal_queue.py` checks every draft (EN original 400+ words, 12 editions, no date, no copy review).
+`source.html` (EN+KO, still carrying `YYYY-MM-DD` / `HH:MM`, no `ipe:copy-review`) + `i18n/<lang>.json` for the other 14 legacy and active language codes. The generators read the dated publication sources. `tests/test_journal_queue.py` checks the 16-edition undated drafts and their separation from published pages. Use the private queue below for daily publishing.
 Publish a draft in 5 steps (the copy review is a gate — posts dated 2026-11-15 or later need `copy_review=iris`, set only after Iris has reviewed):
 1. Pick the date `D` (YYYY-MM-DD) and a KST time `T` (HH:MM) → `git mv scripts/journal_queue/<slug>/source.html scripts/journal_src/D-<slug>.html` and `git mv scripts/journal_queue/<slug>/i18n scripts/journal_i18n/D-<slug>`.
 2. In the moved source, replace `YYYY-MM-DDTHH:MM` with `DTT` first, then every `YYYY-MM-DD` with `D` (`sed -i '' -e "s/YYYY-MM-DDTHH:MM/DTT/" -e "s/YYYY-MM-DD/D/g"`), and add `<meta name="ipe:copy-review" content="iris">` plus `<meta name="ipe:copy-review-date" content="D">` after Iris's review.
 3. `python3 scripts/journal_sync.py && python3 scripts/home_sync.py && python3 scripts/pages_sync.py` (regenerates journal pages, list, sitemap, feed, llms.txt, home cards).
 4. `scripts/check.sh` must be green (journal_check enforces 12 editions + copy review).
 5. Bump `CACHE` in `sw.js`, commit; deploy per the checklist above.
+
+## Daily publishing from the private queue
+
+`~/.ipe/queue/ipe-rest/<slug>/` contains an undated bilingual `source.html`, ten
+translation JSON files in `i18n/` and `iris-review.json`. Use `pt.json` for pt-BR.
+The Iris review records `slug`, `reviewer` (the value `iris`), the review `date`
+in YYYY-MM-DD format and a `sha256` object mapping all eleven relative file
+paths to their complete lowercase SHA-256 hashes. Add each complete directory
+atomically after review. Keep at least seven eligible entries and check the
+count with `python3 scripts/publish_next.py --status`.
+
+The Mac mini uses Python 3.9 or later, Git, Bash, rsync and its existing GitHub
+CLI authentication. Matt configures the single LaunchAgent
+`rest.ipe.ipe-rest-publish` on five-minute calendar ticks. It runs the reviewed
+`scripts/publish_next.py` from the dedicated clone at `~/.ipe/ipe-rest-publish/repo`.
+The publisher fetches the approved `origin/main` and builds the article in a
+temporary checkout. Update the runner checkout to the approved code when
+upgrading the publisher.
+
+The publisher reads the installed idle scheduler's `--status`, the Pawstcard
+scheduler's `--dry-run` and draft's `slot.json` when available. It reserves one
+five-minute slot per day within 12:00–17:54 KST in `daily-slot.json`.
+Before pushing it checks the latest reservations and whether idle or Pawstcard
+are still due to publish or have a running publisher. A new conflict blocks
+the push during that slot.
+
+For a coordinated reservation, use the optional
+`~/.ipe/ipe-rest-publish/slots.json`. Entries are keyed by KST date. The
+`ipe-rest` field takes an HH:MM value. Optional peer arrays keyed by `idle`,
+`draft` or `pawstcard` take HH:MM times or HH:MM-HH:MM ranges and add to the
+readers' results. Keep any manual entries current if a peer moves its slot.
+
+At the reserved time, `--dry-run` must report a tree and a passing
+`check.sh` before the LaunchAgent is enabled. To rehearse before the slot
+opens, add `--now YYYY-MM-DDTHH:MM:00+09:00` for that day's reserved minute.
+`--status` prints the current eligible count and slot using the current remote
+source. Both modes read the queue and state without modifying them. A dry
+run that does not reach the build returns a nonzero exit code.
+
+Use `PAUSE` for a planned stop. `FAILED` latches a publication gate
+failure for operator review. `STOCK_ALERT` records a low eligible count
+and `SOFT_ALERT` records repeated transient failures or an unresolved live
+check. Inspect `pending.json` and the exact candidate SHA on origin/main
+before clearing any uncertain push. After Git confirms a push, the reviewed
+queue entry moves to `.published/`. The publisher then checks the 12
+localized article bodies, 12 localized lists and sitemap using cache-bypassed
+requests. A live-check failure keeps the confirmed Git SHA and the affected
+URLs in `last-result.json`.

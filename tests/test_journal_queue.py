@@ -1,4 +1,4 @@
-"""Draft queue (scripts/journal_queue/<slug>/): undated drafts that must stay out of the site, sitemap and feed."""
+"""Legacy 16-edition fixtures. The external 12-edition queue has its own publisher tests."""
 import json
 import re
 import unittest
@@ -45,8 +45,13 @@ class JournalQueue(unittest.TestCase):
     def test_drafts_are_not_served_anywhere(self):
         served = "".join((ROOT / f).read_text(encoding="utf-8") for f in ("sitemap.xml", "llms.txt", "journal/feed.xml"))
         for d in drafts():
-            self.assertNotIn(d.name, served, d.name)
-            self.assertFalse(list((ROOT / "journal").glob("**/*%s*" % d.name)), d.name)
+            # A reviewed external copy can later publish under the same slug, with a date.
+            published = {f.stem for f in (ROOT / "scripts" / "journal_src").glob(f"????-??-??-{d.name}.html")}
+            for url_segment in re.findall(r'/([^/"\s<>]+)(?=/)', served):
+                if url_segment.endswith(d.name):
+                    self.assertIn(url_segment, published, d.name)
+            for page in (ROOT / "journal").glob(f"**/*{d.name}*/index.html"):
+                self.assertIn(page.parent.name, published, d.name)
 
 
 if __name__ == "__main__":

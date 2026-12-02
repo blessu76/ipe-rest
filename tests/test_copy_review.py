@@ -40,5 +40,11 @@ class CopyReview(unittest.TestCase):
             self.assertTrue(any("언어판 없음" in p for p in JC.problems(d, i)))
 
 
+    def test_posts_after_2026_still_require_review(self):
+        with tempfile.TemporaryDirectory() as t:
+            d, i = make(t, "2027-01-01-x")
+            self.assertTrue(JC.problems(d, i))
+
+
 if __name__ == "__main__":
     unittest.main()

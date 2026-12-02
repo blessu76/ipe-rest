@@ -82,7 +82,7 @@ class JournalGeo(unittest.TestCase):
     def test_post_json_ld_for_every_language(self):
         for f in posts():
             slug = slug_of(f)
-            for lang in ("en", "ko", "ja", "ar"):
+            for lang in indexable_post_langs(slug):
                 src = (ROOT / "journal" / lang / slug / "index.html").read_text(encoding="utf-8")
                 blobs = [json.loads(b) for b in LD.findall(src)]
                 bp = next(b for b in blobs if b["@type"] == "BlogPosting")
@@ -832,7 +832,15 @@ class JournalShellSeo(unittest.TestCase):
             self.assertEqual(m.group(1), en, f)
             self.assertIn("/journal/en/", m.group(1), f)
             n += 1
-        self.assertEqual(n, (len(journal_sync.I18N.LANGS) + 1) * (len(posts()) + 1) + len(journal_sync.I18N.RETIRED) * (len(posts()) + 1))  # 12 live + shell (+ the retired pages), for every post and for the list
+        published = posts()
+        retired = {
+            lang: sum(has_json(post.stem, lang) for post in published)
+            for lang in journal_sync.I18N.RETIRED
+        }
+        # The 12 live editions and the chooser have directories for every post.
+        # Downloaded legacy translations also keep their article and list pages.
+        live_and_chooser = (len(journal_sync.I18N.LANGS) + 1) * (len(published) + 1)
+        self.assertEqual(n, live_and_chooser + sum(count + 1 for count in retired.values() if count))
 
     def test_sitemap_has_no_shell(self):
         root = ET.parse(ROOT / "sitemap.xml").getroot()

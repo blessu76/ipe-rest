@@ -16,6 +16,7 @@ from ipe_web_kit import journal as KJ, languages  # noqa: E402
 
 LEGACY = "legacy-2026-11-14"
 CUTOFF = "2026-11-14"
+POST_SOURCE = re.compile(r"\d{4}-\d{2}-\d{2}-[a-z0-9]+(?:-[a-z0-9]+)*")
 
 
 def meta(src, name):
@@ -27,7 +28,9 @@ def problems(src_dir=None, i18n_dir=None):
     src_dir = Path(src_dir or ROOT / "scripts" / "journal_src")
     i18n_dir = Path(i18n_dir or ROOT / "scripts" / "journal_i18n")
     out, new = [], {}
-    for f in sorted(src_dir.glob("2026-*.html")):
+    for f in sorted(src_dir.glob("*.html")):
+        if not POST_SOURCE.fullmatch(f.stem):
+            continue
         slug = f.stem
         date = slug[:10]
         src = f.read_text(encoding="utf-8")

@@ -323,7 +323,7 @@ class XDefaultSeo(unittest.TestCase):
                 re.search(r'<meta name="description" content="(.*?)"', h).group(1))
 
     def x_default_posts(self):
-        return sorted(p.parent.name for p in (ROOT / "journal").glob("2026-*/index.html"))
+        return sorted(p.parent.name for p in (ROOT / "journal").glob("[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]-*/index.html"))
 
     def roots(self):
         return self.ROOTS + ["journal/%s/index.html" % s for s in self.x_default_posts()]

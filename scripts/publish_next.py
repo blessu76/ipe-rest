@@ -43,6 +43,10 @@ PROSE = re.compile(r'<div class="prose">\n(.*?)\n  </div>', re.S)
 STAMP = "YYYY-MM-DDTHH:MM+09:00"
 CACHE = re.compile(r"(?m)^const CACHE = 'ipe-v([0-9]+)';$")
 LIVE_TIMEOUT = 6
+PAW_KST_STAMP = r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}\+09:00"
+PAW_PUBLISHED_AFTER_PROBE = re.compile(
+    rf"(?P<name>[a-z0-9-]+\.md): published_at (?P<stamp>{PAW_KST_STAMP}) is in the future"
+)
 
 
 class HardFail(Exception):
@@ -51,6 +55,12 @@ class HardFail(Exception):
 
 class SoftFail(Exception):
     """A transient issue or an unavailable coordination entry."""
+
+
+class PeerReportFailed(SoftFail):
+    def __init__(self, peer, result):
+        super().__init__(f"{peer} schedule reader failed")
+        self.result = result
 
 
 @dataclass(frozen=True)
@@ -192,15 +202,54 @@ def peer_report(state, peer, now):
         raise SoftFail(f"{peer} schedule reader is unavailable")
     result = command(repo, sys.executable, "-B", str(script), mode, "--now", now.isoformat(), timeout=15)
     if result.returncode:
-        raise SoftFail(f"{peer} schedule reader failed")
+        raise PeerReportFailed(peer, result)
     return result.stdout
 
 
-def peer_targets(state, peer, day):
+def confirmed_paw_publications(repo, result, probe, observed_at):
+    """Confirm that every probe error comes from a same-day publication already on origin/main."""
+    lines = result.stdout.splitlines()
+    if result.returncode != 1 or len(lines) < 2 or lines[0] != "journal: errors":
+        return []
+    errors = [PAW_PUBLISHED_AFTER_PROBE.fullmatch(line.strip()) for line in lines[1:]]
+    if not all(errors):
+        return []
+    published = []
+    for error in errors:
+        stamp = error["stamp"]
+        try:
+            at = dt.datetime.fromisoformat(stamp)
+        except ValueError:
+            return []
+        if at.date() != probe.date() or not probe < at <= observed_at:
+            return []
+        # The dry-run also reads the private queue and uncommitted files.
+        path = f"refs/remotes/origin/main:journal/posts/{error['name']}"
+        source = command(repo, "git", "show", path, timeout=15)
+        front, close, _ = source.stdout.partition("\n---\n")
+        if (source.returncode or not close or not front.startswith("---\n")
+                or f"published_at: {stamp}" not in front.splitlines()[1:]):
+            return []
+        published.append(at)
+    return published
+
+
+def peer_targets(state, peer, day, observed_at):
     # The pre-window clock lets each publisher report its first eligibility without
     # simulating a due article as published. Existing published times still count.
-    now = dt.datetime.combine(day, dt.time(11, 55), KST)
-    report = peer_report(state, peer, now)
+    probe = dt.datetime.combine(day, dt.time(11, 55), KST)
+    published_times = []
+    try:
+        report = peer_report(state, peer, probe)
+    except PeerReportFailed as exc:
+        if peer != "pawstcard":
+            raise
+        published_times = confirmed_paw_publications(
+            state / "pawstcard-publish" / "repo", exc.result, probe, observed_at
+        )
+        if not published_times:
+            raise
+        report = peer_report(state, peer, max(published_times))
     if peer == "idle":
         slot = re.search(r"today's slot: (\d{2}:\d{2}) KST", report)
         published = re.search(r"published today \(from clone content/\): ([^\n]+)", report)
@@ -208,11 +257,14 @@ def peer_targets(state, peer, day):
             raise SoftFail("could not read idle's scheduled time")
         times = published[1]
         return [slot[1]] if times == "none" else times.split(", ")
-    slot = re.search(r"(?m)^\s*next eligible publish: (\d{4}-\d{2}-\d{2}T\d{2}:\d{2}\+09:00)", report)
+    slot = re.search(rf"(?m)^\s*next eligible publish: ({PAW_KST_STAMP})", report)
     if not slot:
         raise SoftFail("could not read Pawstcard's scheduled time")
+    targets = [at.strftime("%H:%M") for at in published_times]
     candidate = dt.datetime.fromisoformat(slot[1])
-    return [candidate.strftime("%H:%M")] if candidate.date() == day else []
+    if candidate.date() == day:
+        targets.append(candidate.strftime("%H:%M"))
+    return targets
 
 
 def check_peer_delay(state, now):
@@ -655,8 +707,10 @@ class Publisher:
         return self.reconcile(repo, remote_sha, pending)
 
     def peer_reservations(self, day):
+        observed_at = self.now()
+
         def installed(peer, target_day):
-            return peer_targets(self.base.parent, peer, target_day)
+            return peer_targets(self.base.parent, peer, target_day, observed_at)
 
         return read_schedule(self.schedule, day, self.draft_slot, installed)
 

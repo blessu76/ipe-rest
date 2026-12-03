@@ -91,6 +91,59 @@ class PublisherTests(unittest.TestCase):
         self.assertFalse(12 * 60 + 50 <= slot < 13 * 60 + 8)
         self.assertEqual(self.publisher.read("daily-slot.json"), {"day": str(future), "slot": pub.clock(slot)})
 
+    def test_pawstcard_published_after_probe_still_protects_its_actual_slot(self):
+        self.schedule.write_text(json.dumps({str(DATE): {"ipe-rest": "17:45"}}), encoding="utf-8")
+        for peer, script in (("idle", "publish_next.py"), ("pawstcard", "publish_journal.py")):
+            path = self.root / f"{peer}-publish" / "repo" / "scripts" / script
+            path.parent.mkdir(parents=True)
+            path.touch()
+        actual = f"{DATE}T12:02+09:00"
+        failure = f"journal: errors\n  pet-sitting.md: published_at {actual} is in the future\n"
+        replies = [
+            subprocess.CompletedProcess([], 0, "published today (from clone content/): none\ntoday's slot: 15:14 KST\n"),
+            subprocess.CompletedProcess([], 1, failure),
+            subprocess.CompletedProcess([], 0, f"---\npublished_at: {actual}\n---\n"),
+            subprocess.CompletedProcess([], 0, "  would publish: —\n  next eligible publish: 2026-12-04T13:00+09:00\n"),
+        ]
+        with mock.patch.object(pub, "command", side_effect=replies) as command:
+            blocked, reserved = self.publisher.peer_reservations(DATE)
+        self.assertEqual(reserved, pub.minute("17:45"))
+        self.assertTrue(pub.available(reserved, blocked))
+        self.assertFalse(pub.available(pub.minute("15:15"), blocked))
+        self.assertFalse(pub.available(pub.minute("12:10"), blocked))
+        self.assertTrue(pub.available(pub.minute("12:15"), blocked))
+        idle, probe, evidence, retry = [call.args for call in command.call_args_list]
+        self.assertEqual(idle[-1], f"{DATE}T11:55:00+09:00")
+        self.assertEqual(probe[-1], f"{DATE}T11:55:00+09:00")
+        self.assertEqual(evidence[1:], ("git", "show", "refs/remotes/origin/main:journal/posts/pet-sitting.md"))
+        self.assertEqual(retry[-1], f"{DATE}T12:02:00+09:00")
+
+    def test_pawstcard_schedule_errors_still_soft_fail(self):
+        script = self.root / "pawstcard-publish/repo/scripts/publish_journal.py"
+        script.parent.mkdir(parents=True)
+        script.touch()
+        actual = f"{DATE}T12:02+09:00"
+        valid_error = f"pet-sitting.md: published_at {actual} is in the future"
+        cases = (
+            ("updated date", [valid_error.replace("published_at", "updated")], []),
+            ("mixed errors", [valid_error, "other.md: placeholder text in the body"], []),
+            ("after observation", [valid_error.replace("12:02", "17:46")], []),
+            ("next day", [valid_error.replace(str(DATE), "2026-12-04")], []),
+            ("not committed on origin/main", [valid_error], [subprocess.CompletedProcess([], 128, "")]),
+            ("retry error", [valid_error], [
+                subprocess.CompletedProcess([], 0, f"---\npublished_at: {actual}\n---\n"),
+                subprocess.CompletedProcess([], 1, "journal: errors\n  other.md: missing image\n"),
+            ]),
+        )
+        for name, errors, remaining in cases:
+            with self.subTest(name=name):
+                report = "journal: errors\n  " + "\n  ".join(errors) + "\n"
+                replies = [subprocess.CompletedProcess([], 1, report), *remaining]
+                with mock.patch.object(pub, "command", side_effect=replies) as command:
+                    with self.assertRaisesRegex(pub.SoftFail, "pawstcard schedule reader failed"):
+                        pub.peer_targets(self.root, "pawstcard", DATE, FIXED)
+                self.assertEqual(command.call_count, len(replies))
+
     def test_pre_push_check_blocks_a_peer_that_missed_its_planned_slot(self):
         reports = {
             "idle": "queue: 2 entries\ndecision now: (False, 'already published')\n",
@@ -101,6 +154,11 @@ class PublisherTests(unittest.TestCase):
             reports["pawstcard"] = "  would publish: delayed-article (+11 langs)\n"
             with self.assertRaisesRegex(pub.SoftFail, "pawstcard reports a publication due now"):
                 pub.check_peer_delay(self.root, FIXED)
+            lock = self.root / "pawstcard-publish" / "lock"
+            lock.mkdir(parents=True)
+            with self.assertRaisesRegex(pub.SoftFail, "pawstcard publishing lock is active"):
+                pub.check_peer_delay(self.root, FIXED)
+            lock.rmdir()
             reports["idle"] = "queue: 2 entries\ndecision now: (True, 'slot overdue')\n"
             with self.assertRaisesRegex(pub.SoftFail, "idle reports a publication due now"):
                 pub.check_peer_delay(self.root, FIXED)

@@ -86,6 +86,20 @@ ipe()'s debut concept album: ten ambient lo-fi tracks, "ten letters to the you w
   - ไทย [th] (AI translation): https://ipe.rest/journal/th/
   - Tiếng Việt [vi] (AI translation): https://ipe.rest/journal/vi/
   - Türkçe [tr] (AI translation): https://ipe.rest/journal/tr/
+- A screenshot can show a choice (2026-12-05): https://ipe.rest/journal/en/2026-12-05-a-screenshot-shows-a-decision/ - Show a player’s choice with a real gameplay image.
+  - original language: en
+  - [en] A screenshot can show a choice: https://ipe.rest/journal/en/2026-12-05-a-screenshot-shows-a-decision/
+  - [ko] 스크린샷에 선택을 담는 법: https://ipe.rest/journal/ko/2026-12-05-a-screenshot-shows-a-decision/
+  - [ja] 選択が見えるスクリーンショット (AI translation): https://ipe.rest/journal/ja/2026-12-05-a-screenshot-shows-a-decision/
+  - [zh-Hant] 讓截圖看得出玩家的選擇 (AI translation): https://ipe.rest/journal/zh-Hant/2026-12-05-a-screenshot-shows-a-decision/
+  - [es] Una captura puede mostrar una elección (AI translation): https://ipe.rest/journal/es/2026-12-05-a-screenshot-shows-a-decision/
+  - [pt-BR] Uma captura pode mostrar uma escolha (AI translation): https://ipe.rest/journal/pt-BR/2026-12-05-a-screenshot-shows-a-decision/
+  - [fr] Une capture peut montrer un choix (AI translation): https://ipe.rest/journal/fr/2026-12-05-a-screenshot-shows-a-decision/
+  - [de] Ein Screenshot zeigt eine Wahl (AI translation): https://ipe.rest/journal/de/2026-12-05-a-screenshot-shows-a-decision/
+  - [id] Cuplikan layar bisa menunjukkan pilihan (AI translation): https://ipe.rest/journal/id/2026-12-05-a-screenshot-shows-a-decision/
+  - [th] ภาพหน้าจอที่ทำให้เห็นทางเลือก (AI translation): https://ipe.rest/journal/th/2026-12-05-a-screenshot-shows-a-decision/
+  - [vi] Ảnh chụp màn hình cho thấy lựa chọn (AI translation): https://ipe.rest/journal/vi/2026-12-05-a-screenshot-shows-a-decision/
+  - [tr] Bir ekran görüntüsü seçimi gösterebilir (AI translation): https://ipe.rest/journal/tr/2026-12-05-a-screenshot-shows-a-decision/
 - A journal address you can read aloud (2026-11-25): https://ipe.rest/journal/en/2026-11-25-why-every-page-has-an-address-you-can-read-aloud/ - Read the language, publication date and short name in the official address of an ipe.rest journal entry.
   - original language: en
   - [en] A journal address you can read aloud: https://ipe.rest/journal/en/2026-11-25-why-every-page-has-an-address-you-can-read-aloud/

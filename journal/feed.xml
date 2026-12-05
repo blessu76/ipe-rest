@@ -6,7 +6,15 @@
     <atom:link href="https://ipe.rest/journal/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Notes from ipe(): music, design and how a small studio works. Written in English and Korean.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 25 Nov 2026 14:12:00 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 12:00:00 +0900</lastBuildDate>
+    <item>
+      <title>A screenshot can show a choice</title>
+      <link>https://ipe.rest/journal/en/2026-12-05-a-screenshot-shows-a-decision/</link>
+      <guid isPermaLink="true">https://ipe.rest/journal/en/2026-12-05-a-screenshot-shows-a-decision/</guid>
+      <pubDate>Sat, 05 Dec 2026 12:00:00 +0900</pubDate>
+      <category>studio</category>
+      <description>Show a player’s choice with a real gameplay image.</description>
+    </item>
     <item>
       <title>A journal address you can read aloud</title>
       <link>https://ipe.rest/journal/en/2026-11-25-why-every-page-has-an-address-you-can-read-aloud/</link>

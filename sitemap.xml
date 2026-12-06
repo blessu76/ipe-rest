@@ -5,7 +5,7 @@
   <!-- home:start -->
   <url>
     <loc>https://ipe.rest/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ipe.rest/"/>
@@ -25,7 +25,7 @@
   </url>
   <url>
     <loc>https://ipe.rest/en/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ipe.rest/"/>
@@ -45,7 +45,7 @@
   </url>
   <url>
     <loc>https://ipe.rest/ko/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ipe.rest/"/>
@@ -65,7 +65,7 @@
   </url>
   <url>
     <loc>https://ipe.rest/ja/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ipe.rest/"/>
@@ -85,7 +85,7 @@
   </url>
   <url>
     <loc>https://ipe.rest/zh-Hant/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ipe.rest/"/>
@@ -105,7 +105,7 @@
   </url>
   <url>
     <loc>https://ipe.rest/es/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ipe.rest/"/>
@@ -125,7 +125,7 @@
   </url>
   <url>
     <loc>https://ipe.rest/pt-BR/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ipe.rest/"/>
@@ -145,7 +145,7 @@
   </url>
   <url>
     <loc>https://ipe.rest/fr/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ipe.rest/"/>
@@ -165,7 +165,7 @@
   </url>
   <url>
     <loc>https://ipe.rest/de/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ipe.rest/"/>
@@ -185,7 +185,7 @@
   </url>
   <url>
     <loc>https://ipe.rest/id/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ipe.rest/"/>
@@ -205,7 +205,7 @@
   </url>
   <url>
     <loc>https://ipe.rest/th/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ipe.rest/"/>
@@ -225,7 +225,7 @@
   </url>
   <url>
     <loc>https://ipe.rest/vi/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ipe.rest/"/>
@@ -245,7 +245,7 @@
   </url>
   <url>
     <loc>https://ipe.rest/tr/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ipe.rest/"/>
@@ -267,7 +267,7 @@
   <!-- journal:start -->
   <url>
     <loc>https://ipe.rest/journal/en/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ipe.rest/journal/en/"/>
@@ -290,7 +290,7 @@
   </url>
   <url>
     <loc>https://ipe.rest/journal/ko/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ipe.rest/journal/en/"/>
@@ -313,7 +313,7 @@
   </url>
   <url>
     <loc>https://ipe.rest/journal/ja/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ipe.rest/journal/en/"/>
@@ -336,7 +336,7 @@
   </url>
   <url>
     <loc>https://ipe.rest/journal/zh-Hant/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ipe.rest/journal/en/"/>
@@ -359,7 +359,7 @@
   </url>
   <url>
     <loc>https://ipe.rest/journal/es/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ipe.rest/journal/en/"/>
@@ -382,7 +382,7 @@
   </url>
   <url>
     <loc>https://ipe.rest/journal/pt-BR/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ipe.rest/journal/en/"/>
@@ -405,7 +405,7 @@
   </url>
   <url>
     <loc>https://ipe.rest/journal/fr/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ipe.rest/journal/en/"/>
@@ -428,7 +428,7 @@
   </url>
   <url>
     <loc>https://ipe.rest/journal/de/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ipe.rest/journal/en/"/>
@@ -451,7 +451,7 @@
   </url>
   <url>
     <loc>https://ipe.rest/journal/id/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ipe.rest/journal/en/"/>
@@ -474,7 +474,7 @@
   </url>
   <url>
     <loc>https://ipe.rest/journal/th/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ipe.rest/journal/en/"/>
@@ -497,7 +497,7 @@
   </url>
   <url>
     <loc>https://ipe.rest/journal/vi/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ipe.rest/journal/en/"/>
@@ -520,7 +520,7 @@
   </url>
   <url>
     <loc>https://ipe.rest/journal/tr/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ipe.rest/journal/en/"/>
@@ -543,7 +543,7 @@
   </url>
   <url>
     <loc>https://ipe.rest/journal/zh/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ipe.rest/journal/en/"/>
@@ -566,7 +566,7 @@
   </url>
   <url>
     <loc>https://ipe.rest/journal/ru/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ipe.rest/journal/en/"/>
@@ -589,7 +589,7 @@
   </url>
   <url>
     <loc>https://ipe.rest/journal/ar/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ipe.rest/journal/en/"/>
@@ -612,7 +612,7 @@
   </url>
   <url>
     <loc>https://ipe.rest/journal/hi/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ipe.rest/journal/en/"/>
@@ -632,6 +632,246 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://ipe.rest/journal/ru/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://ipe.rest/journal/ar/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://ipe.rest/journal/hi/"/>
+  </url>
+  <url>
+    <loc>https://ipe.rest/journal/en/2026-12-06-a-smooth-roll-a-steady-simulation/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ipe.rest/journal/en/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ipe.rest/journal/en/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ipe.rest/journal/ko/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ipe.rest/journal/ja/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ipe.rest/journal/zh-Hant/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ipe.rest/journal/es/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ipe.rest/journal/pt-BR/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ipe.rest/journal/fr/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ipe.rest/journal/de/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ipe.rest/journal/id/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ipe.rest/journal/th/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ipe.rest/journal/vi/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ipe.rest/journal/tr/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <image:image><image:loc>https://ipe.rest/og-image.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://ipe.rest/journal/ko/2026-12-06-a-smooth-roll-a-steady-simulation/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ipe.rest/journal/en/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ipe.rest/journal/en/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ipe.rest/journal/ko/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ipe.rest/journal/ja/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ipe.rest/journal/zh-Hant/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ipe.rest/journal/es/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ipe.rest/journal/pt-BR/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ipe.rest/journal/fr/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ipe.rest/journal/de/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ipe.rest/journal/id/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ipe.rest/journal/th/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ipe.rest/journal/vi/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ipe.rest/journal/tr/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <image:image><image:loc>https://ipe.rest/og-image.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://ipe.rest/journal/ja/2026-12-06-a-smooth-roll-a-steady-simulation/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ipe.rest/journal/en/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ipe.rest/journal/en/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ipe.rest/journal/ko/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ipe.rest/journal/ja/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ipe.rest/journal/zh-Hant/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ipe.rest/journal/es/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ipe.rest/journal/pt-BR/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ipe.rest/journal/fr/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ipe.rest/journal/de/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ipe.rest/journal/id/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ipe.rest/journal/th/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ipe.rest/journal/vi/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ipe.rest/journal/tr/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <image:image><image:loc>https://ipe.rest/og-image.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://ipe.rest/journal/zh-Hant/2026-12-06-a-smooth-roll-a-steady-simulation/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ipe.rest/journal/en/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ipe.rest/journal/en/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ipe.rest/journal/ko/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ipe.rest/journal/ja/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ipe.rest/journal/zh-Hant/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ipe.rest/journal/es/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ipe.rest/journal/pt-BR/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ipe.rest/journal/fr/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ipe.rest/journal/de/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ipe.rest/journal/id/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ipe.rest/journal/th/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ipe.rest/journal/vi/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ipe.rest/journal/tr/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <image:image><image:loc>https://ipe.rest/og-image.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://ipe.rest/journal/es/2026-12-06-a-smooth-roll-a-steady-simulation/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ipe.rest/journal/en/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ipe.rest/journal/en/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ipe.rest/journal/ko/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ipe.rest/journal/ja/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ipe.rest/journal/zh-Hant/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ipe.rest/journal/es/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ipe.rest/journal/pt-BR/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ipe.rest/journal/fr/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ipe.rest/journal/de/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ipe.rest/journal/id/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ipe.rest/journal/th/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ipe.rest/journal/vi/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ipe.rest/journal/tr/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <image:image><image:loc>https://ipe.rest/og-image.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://ipe.rest/journal/pt-BR/2026-12-06-a-smooth-roll-a-steady-simulation/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ipe.rest/journal/en/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ipe.rest/journal/en/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ipe.rest/journal/ko/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ipe.rest/journal/ja/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ipe.rest/journal/zh-Hant/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ipe.rest/journal/es/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ipe.rest/journal/pt-BR/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ipe.rest/journal/fr/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ipe.rest/journal/de/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ipe.rest/journal/id/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ipe.rest/journal/th/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ipe.rest/journal/vi/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ipe.rest/journal/tr/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <image:image><image:loc>https://ipe.rest/og-image.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://ipe.rest/journal/fr/2026-12-06-a-smooth-roll-a-steady-simulation/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ipe.rest/journal/en/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ipe.rest/journal/en/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ipe.rest/journal/ko/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ipe.rest/journal/ja/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ipe.rest/journal/zh-Hant/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ipe.rest/journal/es/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ipe.rest/journal/pt-BR/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ipe.rest/journal/fr/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ipe.rest/journal/de/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ipe.rest/journal/id/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ipe.rest/journal/th/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ipe.rest/journal/vi/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ipe.rest/journal/tr/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <image:image><image:loc>https://ipe.rest/og-image.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://ipe.rest/journal/de/2026-12-06-a-smooth-roll-a-steady-simulation/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ipe.rest/journal/en/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ipe.rest/journal/en/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ipe.rest/journal/ko/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ipe.rest/journal/ja/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ipe.rest/journal/zh-Hant/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ipe.rest/journal/es/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ipe.rest/journal/pt-BR/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ipe.rest/journal/fr/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ipe.rest/journal/de/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ipe.rest/journal/id/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ipe.rest/journal/th/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ipe.rest/journal/vi/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ipe.rest/journal/tr/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <image:image><image:loc>https://ipe.rest/og-image.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://ipe.rest/journal/id/2026-12-06-a-smooth-roll-a-steady-simulation/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ipe.rest/journal/en/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ipe.rest/journal/en/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ipe.rest/journal/ko/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ipe.rest/journal/ja/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ipe.rest/journal/zh-Hant/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ipe.rest/journal/es/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ipe.rest/journal/pt-BR/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ipe.rest/journal/fr/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ipe.rest/journal/de/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ipe.rest/journal/id/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ipe.rest/journal/th/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ipe.rest/journal/vi/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ipe.rest/journal/tr/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <image:image><image:loc>https://ipe.rest/og-image.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://ipe.rest/journal/th/2026-12-06-a-smooth-roll-a-steady-simulation/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ipe.rest/journal/en/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ipe.rest/journal/en/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ipe.rest/journal/ko/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ipe.rest/journal/ja/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ipe.rest/journal/zh-Hant/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ipe.rest/journal/es/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ipe.rest/journal/pt-BR/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ipe.rest/journal/fr/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ipe.rest/journal/de/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ipe.rest/journal/id/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ipe.rest/journal/th/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ipe.rest/journal/vi/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ipe.rest/journal/tr/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <image:image><image:loc>https://ipe.rest/og-image.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://ipe.rest/journal/vi/2026-12-06-a-smooth-roll-a-steady-simulation/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ipe.rest/journal/en/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ipe.rest/journal/en/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ipe.rest/journal/ko/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ipe.rest/journal/ja/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ipe.rest/journal/zh-Hant/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ipe.rest/journal/es/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ipe.rest/journal/pt-BR/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ipe.rest/journal/fr/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ipe.rest/journal/de/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ipe.rest/journal/id/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ipe.rest/journal/th/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ipe.rest/journal/vi/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ipe.rest/journal/tr/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <image:image><image:loc>https://ipe.rest/og-image.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://ipe.rest/journal/tr/2026-12-06-a-smooth-roll-a-steady-simulation/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ipe.rest/journal/en/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ipe.rest/journal/en/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ipe.rest/journal/ko/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ipe.rest/journal/ja/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ipe.rest/journal/zh-Hant/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ipe.rest/journal/es/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ipe.rest/journal/pt-BR/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ipe.rest/journal/fr/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ipe.rest/journal/de/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://ipe.rest/journal/id/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://ipe.rest/journal/th/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://ipe.rest/journal/vi/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ipe.rest/journal/tr/2026-12-06-a-smooth-roll-a-steady-simulation/"/>
+    <image:image><image:loc>https://ipe.rest/og-image.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://ipe.rest/journal/en/2026-12-05-a-screenshot-shows-a-decision/</loc>

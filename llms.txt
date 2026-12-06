@@ -86,6 +86,20 @@ ipe()'s debut concept album: ten ambient lo-fi tracks, "ten letters to the you w
   - ไทย [th] (AI translation): https://ipe.rest/journal/th/
   - Tiếng Việt [vi] (AI translation): https://ipe.rest/journal/vi/
   - Türkçe [tr] (AI translation): https://ipe.rest/journal/tr/
+- A smooth roll, a steady simulation (2026-12-06): https://ipe.rest/journal/en/2026-12-06-a-smooth-roll-a-steady-simulation/ - Why a steady roll can look jerky on screen.
+  - original language: en
+  - [en] A smooth roll, a steady simulation: https://ipe.rest/journal/en/2026-12-06-a-smooth-roll-a-steady-simulation/
+  - [ko] 공은 매끄럽게, 계산은 일정하게: https://ipe.rest/journal/ko/2026-12-06-a-smooth-roll-a-steady-simulation/
+  - [ja] 滑らかな転がり、一定の物理更新 (AI translation): https://ipe.rest/journal/ja/2026-12-06-a-smooth-roll-a-steady-simulation/
+  - [zh-Hant] 滾動更平順，物理步進照常 (AI translation): https://ipe.rest/journal/zh-Hant/2026-12-06-a-smooth-roll-a-steady-simulation/
+  - [es] Un rodar suave, una simulación constante (AI translation): https://ipe.rest/journal/es/2026-12-06-a-smooth-roll-a-steady-simulation/
+  - [pt-BR] Uma bola, dois ritmos (AI translation): https://ipe.rest/journal/pt-BR/2026-12-06-a-smooth-roll-a-steady-simulation/
+  - [fr] Une bille, deux rythmes (AI translation): https://ipe.rest/journal/fr/2026-12-06-a-smooth-roll-a-steady-simulation/
+  - [de] Flüssiges Rollen, feste Physikschritte (AI translation): https://ipe.rest/journal/de/2026-12-06-a-smooth-roll-a-steady-simulation/
+  - [id] Bola bergulir mulus, fisika tetap (AI translation): https://ipe.rest/journal/id/2026-12-06-a-smooth-roll-a-steady-simulation/
+  - [th] ลูกบอลกลิ้งลื่น ฟิสิกส์เดินจังหวะเดิม (AI translation): https://ipe.rest/journal/th/2026-12-06-a-smooth-roll-a-steady-simulation/
+  - [vi] Bóng lăn mượt, mô phỏng đều (AI translation): https://ipe.rest/journal/vi/2026-12-06-a-smooth-roll-a-steady-simulation/
+  - [tr] Akıcı yuvarlanma, sabit fizik adımları (AI translation): https://ipe.rest/journal/tr/2026-12-06-a-smooth-roll-a-steady-simulation/
 - A screenshot can show a choice (2026-12-05): https://ipe.rest/journal/en/2026-12-05-a-screenshot-shows-a-decision/ - Show a player’s choice with a real gameplay image.
   - original language: en
   - [en] A screenshot can show a choice: https://ipe.rest/journal/en/2026-12-05-a-screenshot-shows-a-decision/

@@ -6,7 +6,15 @@
     <atom:link href="https://ipe.rest/journal/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Notes from ipe(): music, design and how a small studio works. Written in English and Korean.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 12:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 14:50:00 +0900</lastBuildDate>
+    <item>
+      <title>A smooth roll, a steady simulation</title>
+      <link>https://ipe.rest/journal/en/2026-12-06-a-smooth-roll-a-steady-simulation/</link>
+      <guid isPermaLink="true">https://ipe.rest/journal/en/2026-12-06-a-smooth-roll-a-steady-simulation/</guid>
+      <pubDate>Sun, 06 Dec 2026 14:50:00 +0900</pubDate>
+      <category>development</category>
+      <description>Why a steady roll can look jerky on screen.</description>
+    </item>
     <item>
       <title>A screenshot can show a choice</title>
       <link>https://ipe.rest/journal/en/2026-12-05-a-screenshot-shows-a-decision/</link>

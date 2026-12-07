@@ -86,6 +86,20 @@ ipe()'s debut concept album: ten ambient lo-fi tracks, "ten letters to the you w
   - ไทย [th] (AI translation): https://ipe.rest/journal/th/
   - Tiếng Việt [vi] (AI translation): https://ipe.rest/journal/vi/
   - Türkçe [tr] (AI translation): https://ipe.rest/journal/tr/
+- A song title that opens a session (2026-12-07): https://ipe.rest/journal/en/2026-12-07-a-song-title-that-opens-a-session/ - An idle() song title alongside “Hello, world!”
+  - original language: en
+  - [en] A song title that opens a session: https://ipe.rest/journal/en/2026-12-07-a-song-title-that-opens-a-session/
+  - [ko] 작업의 첫인사가 되는 노래 제목: https://ipe.rest/journal/ko/2026-12-07-a-song-title-that-opens-a-session/
+  - [ja] 作業の始まりに挨拶する曲名 (AI translation): https://ipe.rest/journal/ja/2026-12-07-a-song-title-that-opens-a-session/
+  - [zh-Hant] 用歌名為工作開場 (AI translation): https://ipe.rest/journal/zh-Hant/2026-12-07-a-song-title-that-opens-a-session/
+  - [es] Una canción para empezar a trabajar (AI translation): https://ipe.rest/journal/es/2026-12-07-a-song-title-that-opens-a-session/
+  - [pt-BR] Uma canção para começar o trabalho (AI translation): https://ipe.rest/journal/pt-BR/2026-12-07-a-song-title-that-opens-a-session/
+  - [fr] Une chanson pour se mettre au travail (AI translation): https://ipe.rest/journal/fr/2026-12-07-a-song-title-that-opens-a-session/
+  - [de] Ein Lied für den Arbeitsbeginn (AI translation): https://ipe.rest/journal/de/2026-12-07-a-song-title-that-opens-a-session/
+  - [id] Lagu untuk mulai bekerja (AI translation): https://ipe.rest/journal/id/2026-12-07-a-song-title-that-opens-a-session/
+  - [th] เพลงสำหรับเริ่มลงมือทำงาน (AI translation): https://ipe.rest/journal/th/2026-12-07-a-song-title-that-opens-a-session/
+  - [vi] Một bài hát để bắt đầu làm việc (AI translation): https://ipe.rest/journal/vi/2026-12-07-a-song-title-that-opens-a-session/
+  - [tr] İşe başlarken açılacak bir şarkı (AI translation): https://ipe.rest/journal/tr/2026-12-07-a-song-title-that-opens-a-session/
 - A smooth roll, a steady simulation (2026-12-06): https://ipe.rest/journal/en/2026-12-06-a-smooth-roll-a-steady-simulation/ - Why a steady roll can look jerky on screen.
   - original language: en
   - [en] A smooth roll, a steady simulation: https://ipe.rest/journal/en/2026-12-06-a-smooth-roll-a-steady-simulation/

@@ -86,6 +86,20 @@ ipe()'s debut concept album: ten ambient lo-fi tracks, "ten letters to the you w
   - ไทย [th] (AI translation): https://ipe.rest/journal/th/
   - Tiếng Việt [vi] (AI translation): https://ipe.rest/journal/vi/
   - Türkçe [tr] (AI translation): https://ipe.rest/journal/tr/
+- Play the puzzle with the sound off (2026-12-08): https://ipe.rest/journal/en/2026-12-08-play-the-puzzle-with-the-sound-off/ - How puzzle cues show that a gate is open.
+  - original language: en
+  - [en] Play the puzzle with the sound off: https://ipe.rest/journal/en/2026-12-08-play-the-puzzle-with-the-sound-off/
+  - [ko] 소리를 끄고 퍼즐을 풀어 보세요: https://ipe.rest/journal/ko/2026-12-08-play-the-puzzle-with-the-sound-off/
+  - [ja] 音を消してパズルを解いてみる (AI translation): https://ipe.rest/journal/ja/2026-12-08-play-the-puzzle-with-the-sound-off/
+  - [zh-Hant] 關掉聲音，試著解謎 (AI translation): https://ipe.rest/journal/zh-Hant/2026-12-08-play-the-puzzle-with-the-sound-off/
+  - [es] Juega al puzle con el sonido apagado (AI translation): https://ipe.rest/journal/es/2026-12-08-play-the-puzzle-with-the-sound-off/
+  - [pt-BR] Jogue o quebra-cabeça sem som (AI translation): https://ipe.rest/journal/pt-BR/2026-12-08-play-the-puzzle-with-the-sound-off/
+  - [fr] Jouer au puzzle sans le son (AI translation): https://ipe.rest/journal/fr/2026-12-08-play-the-puzzle-with-the-sound-off/
+  - [de] Spiele das Rätsel ohne Ton (AI translation): https://ipe.rest/journal/de/2026-12-08-play-the-puzzle-with-the-sound-off/
+  - [id] Mainkan teka-teki tanpa suara (AI translation): https://ipe.rest/journal/id/2026-12-08-play-the-puzzle-with-the-sound-off/
+  - [th] ลองเล่นเกมปริศนาแบบปิดเสียง (AI translation): https://ipe.rest/journal/th/2026-12-08-play-the-puzzle-with-the-sound-off/
+  - [vi] Thử chơi giải đố khi tắt âm thanh (AI translation): https://ipe.rest/journal/vi/2026-12-08-play-the-puzzle-with-the-sound-off/
+  - [tr] Bulmacayı sesi kapatarak oyna (AI translation): https://ipe.rest/journal/tr/2026-12-08-play-the-puzzle-with-the-sound-off/
 - A song title that opens a session (2026-12-07): https://ipe.rest/journal/en/2026-12-07-a-song-title-that-opens-a-session/ - An idle() song title alongside “Hello, world!”
   - original language: en
   - [en] A song title that opens a session: https://ipe.rest/journal/en/2026-12-07-a-song-title-that-opens-a-session/

@@ -86,6 +86,20 @@ ipe()'s debut concept album: ten ambient lo-fi tracks, "ten letters to the you w
   - ไทย [th] (AI translation): https://ipe.rest/journal/th/
   - Tiếng Việt [vi] (AI translation): https://ipe.rest/journal/vi/
   - Türkçe [tr] (AI translation): https://ipe.rest/journal/tr/
+- The contact page starts with an address (2026-12-09): https://ipe.rest/journal/en/2026-12-09-the-contact-page-starts-with-an-address/ - The ipe.rest contact page shows one email address and a link that can open a draft in your mail app.
+  - original language: en
+  - [en] The contact page starts with an address: https://ipe.rest/journal/en/2026-12-09-the-contact-page-starts-with-an-address/
+  - [ko] 문의 페이지는 주소로 시작합니다: https://ipe.rest/journal/ko/2026-12-09-the-contact-page-starts-with-an-address/
+  - [ja] お問い合わせはアドレスから (AI translation): https://ipe.rest/journal/ja/2026-12-09-the-contact-page-starts-with-an-address/
+  - [zh-Hant] 聯絡頁從一個地址開始 (AI translation): https://ipe.rest/journal/zh-Hant/2026-12-09-the-contact-page-starts-with-an-address/
+  - [es] La página de contacto empieza con una dirección (AI translation): https://ipe.rest/journal/es/2026-12-09-the-contact-page-starts-with-an-address/
+  - [pt-BR] A página de contato começa com um endereço (AI translation): https://ipe.rest/journal/pt-BR/2026-12-09-the-contact-page-starts-with-an-address/
+  - [fr] La page de contact commence par une adresse (AI translation): https://ipe.rest/journal/fr/2026-12-09-the-contact-page-starts-with-an-address/
+  - [de] Die Kontaktseite beginnt mit einer Adresse (AI translation): https://ipe.rest/journal/de/2026-12-09-the-contact-page-starts-with-an-address/
+  - [id] Halaman kontak dimulai dengan alamat (AI translation): https://ipe.rest/journal/id/2026-12-09-the-contact-page-starts-with-an-address/
+  - [th] หน้าติดต่อเริ่มด้วยที่อยู่อีเมล (AI translation): https://ipe.rest/journal/th/2026-12-09-the-contact-page-starts-with-an-address/
+  - [vi] Trang liên hệ bắt đầu bằng một địa chỉ (AI translation): https://ipe.rest/journal/vi/2026-12-09-the-contact-page-starts-with-an-address/
+  - [tr] İletişim sayfası bir adresle başlar (AI translation): https://ipe.rest/journal/tr/2026-12-09-the-contact-page-starts-with-an-address/
 - Play the puzzle with the sound off (2026-12-08): https://ipe.rest/journal/en/2026-12-08-play-the-puzzle-with-the-sound-off/ - How puzzle cues show that a gate is open.
   - original language: en
   - [en] Play the puzzle with the sound off: https://ipe.rest/journal/en/2026-12-08-play-the-puzzle-with-the-sound-off/

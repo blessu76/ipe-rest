@@ -6,7 +6,15 @@
     <atom:link href="https://ipe.rest/journal/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Notes from ipe(): music, design and how a small studio works. Written in English and Korean.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 14:45:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 15:50:00 +0900</lastBuildDate>
+    <item>
+      <title>The contact page starts with an address</title>
+      <link>https://ipe.rest/journal/en/2026-12-09-the-contact-page-starts-with-an-address/</link>
+      <guid isPermaLink="true">https://ipe.rest/journal/en/2026-12-09-the-contact-page-starts-with-an-address/</guid>
+      <pubDate>Wed, 09 Dec 2026 15:50:00 +0900</pubDate>
+      <category>studio</category>
+      <description>The ipe.rest contact page shows one email address and a link that can open a draft in your mail app.</description>
+    </item>
     <item>
       <title>Play the puzzle with the sound off</title>
       <link>https://ipe.rest/journal/en/2026-12-08-play-the-puzzle-with-the-sound-off/</link>

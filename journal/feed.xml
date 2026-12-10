@@ -6,7 +6,15 @@
     <atom:link href="https://ipe.rest/journal/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Notes from ipe(): music, design and how a small studio works. Written in English and Korean.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 15:50:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 12:40:00 +0900</lastBuildDate>
+    <item>
+      <title>What a Coming Soon Card Tells You</title>
+      <link>https://ipe.rest/journal/en/2026-12-10-what-a-coming-soon-card-tells-you/</link>
+      <guid isPermaLink="true">https://ipe.rest/journal/en/2026-12-10-what-a-coming-soon-card-tells-you/</guid>
+      <pubDate>Thu, 10 Dec 2026 12:40:00 +0900</pubDate>
+      <category>studio</category>
+      <description>How to read a game hub’s Coming soon badge, description, and platform labels without assuming a release date.</description>
+    </item>
     <item>
       <title>The contact page starts with an address</title>
       <link>https://ipe.rest/journal/en/2026-12-09-the-contact-page-starts-with-an-address/</link>

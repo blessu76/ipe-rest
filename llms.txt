@@ -86,6 +86,20 @@ ipe()'s debut concept album: ten ambient lo-fi tracks, "ten letters to the you w
   - ไทย [th] (AI translation): https://ipe.rest/journal/th/
   - Tiếng Việt [vi] (AI translation): https://ipe.rest/journal/vi/
   - Türkçe [tr] (AI translation): https://ipe.rest/journal/tr/
+- What a tracklist lets you compare (2026-12-11): https://ipe.rest/journal/en/2026-12-11-what-a-tracklist-lets-you-compare/ - A tracklist shows the order, the titles and where each song sits, but not what the listening feels like.
+  - original language: en
+  - [en] What a tracklist lets you compare: https://ipe.rest/journal/en/2026-12-11-what-a-tracklist-lets-you-compare/
+  - [ko] 트랙 목록으로 무엇을 비교할 수 있을까: https://ipe.rest/journal/ko/2026-12-11-what-a-tracklist-lets-you-compare/
+  - [ja] トラックリストで比べられること (AI translation): https://ipe.rest/journal/ja/2026-12-11-what-a-tracklist-lets-you-compare/
+  - [zh-Hant] 曲目清單讓你比較什麼 (AI translation): https://ipe.rest/journal/zh-Hant/2026-12-11-what-a-tracklist-lets-you-compare/
+  - [es] Qué te deja comparar una lista de canciones (AI translation): https://ipe.rest/journal/es/2026-12-11-what-a-tracklist-lets-you-compare/
+  - [pt-BR] O que uma lista de faixas deixa você comparar (AI translation): https://ipe.rest/journal/pt-BR/2026-12-11-what-a-tracklist-lets-you-compare/
+  - [fr] Ce qu'une liste de titres vous laisse comparer (AI translation): https://ipe.rest/journal/fr/2026-12-11-what-a-tracklist-lets-you-compare/
+  - [de] Was eine Titelliste dich vergleichen lässt (AI translation): https://ipe.rest/journal/de/2026-12-11-what-a-tracklist-lets-you-compare/
+  - [id] Apa yang bisa kamu bandingkan dari daftar lagu (AI translation): https://ipe.rest/journal/id/2026-12-11-what-a-tracklist-lets-you-compare/
+  - [th] รายการเพลงให้คุณเปรียบเทียบอะไรได้บ้าง (AI translation): https://ipe.rest/journal/th/2026-12-11-what-a-tracklist-lets-you-compare/
+  - [vi] Danh sách bài hát cho bạn so sánh điều gì (AI translation): https://ipe.rest/journal/vi/2026-12-11-what-a-tracklist-lets-you-compare/
+  - [tr] Bir çalma listesi sana neyi karşılaştırtır (AI translation): https://ipe.rest/journal/tr/2026-12-11-what-a-tracklist-lets-you-compare/
 - What a Coming Soon Card Tells You (2026-12-10): https://ipe.rest/journal/en/2026-12-10-what-a-coming-soon-card-tells-you/ - How to read a game hub’s Coming soon badge, description, and platform labels without assuming a release date.
   - original language: en
   - [en] What a Coming Soon Card Tells You: https://ipe.rest/journal/en/2026-12-10-what-a-coming-soon-card-tells-you/

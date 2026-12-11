@@ -6,7 +6,15 @@
     <atom:link href="https://ipe.rest/journal/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Notes from ipe(): music, design and how a small studio works. Written in English and Korean.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 12:40:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 17:45:00 +0900</lastBuildDate>
+    <item>
+      <title>What a tracklist lets you compare</title>
+      <link>https://ipe.rest/journal/en/2026-12-11-what-a-tracklist-lets-you-compare/</link>
+      <guid isPermaLink="true">https://ipe.rest/journal/en/2026-12-11-what-a-tracklist-lets-you-compare/</guid>
+      <pubDate>Fri, 11 Dec 2026 17:45:00 +0900</pubDate>
+      <category>studio</category>
+      <description>A tracklist shows the order, the titles and where each song sits, but not what the listening feels like.</description>
+    </item>
     <item>
       <title>What a Coming Soon Card Tells You</title>
       <link>https://ipe.rest/journal/en/2026-12-10-what-a-coming-soon-card-tells-you/</link>

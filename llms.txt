@@ -86,6 +86,20 @@ ipe()'s debut concept album: ten ambient lo-fi tracks, "ten letters to the you w
   - ไทย [th] (AI translation): https://ipe.rest/journal/th/
   - Tiếng Việt [vi] (AI translation): https://ipe.rest/journal/vi/
   - Türkçe [tr] (AI translation): https://ipe.rest/journal/tr/
+- What an album cover has to do (2026-12-12): https://ipe.rest/journal/en/2026-12-12-what-an-album-cover-has-to-do/ - One album cover beside the tracks and player.
+  - original language: en
+  - [en] What an album cover has to do: https://ipe.rest/journal/en/2026-12-12-what-an-album-cover-has-to-do/
+  - [ko] 앨범 표지가 하는 일: https://ipe.rest/journal/ko/2026-12-12-what-an-album-cover-has-to-do/
+  - [ja] アルバムの表紙が果たす役割 (AI translation): https://ipe.rest/journal/ja/2026-12-12-what-an-album-cover-has-to-do/
+  - [zh-Hant] 專輯封面要做的事 (AI translation): https://ipe.rest/journal/zh-Hant/2026-12-12-what-an-album-cover-has-to-do/
+  - [es] Para qué sirve una portada de disco (AI translation): https://ipe.rest/journal/es/2026-12-12-what-an-album-cover-has-to-do/
+  - [pt-BR] Para que serve a capa de um álbum (AI translation): https://ipe.rest/journal/pt-BR/2026-12-12-what-an-album-cover-has-to-do/
+  - [fr] À quoi sert une pochette d’album (AI translation): https://ipe.rest/journal/fr/2026-12-12-what-an-album-cover-has-to-do/
+  - [de] Was ein Albumcover leisten muss (AI translation): https://ipe.rest/journal/de/2026-12-12-what-an-album-cover-has-to-do/
+  - [id] Apa tugas sampul album (AI translation): https://ipe.rest/journal/id/2026-12-12-what-an-album-cover-has-to-do/
+  - [th] ปกอัลบั้มทำหน้าที่อะไร (AI translation): https://ipe.rest/journal/th/2026-12-12-what-an-album-cover-has-to-do/
+  - [vi] Bìa album có nhiệm vụ gì (AI translation): https://ipe.rest/journal/vi/2026-12-12-what-an-album-cover-has-to-do/
+  - [tr] Bir albüm kapağı ne işe yarar? (AI translation): https://ipe.rest/journal/tr/2026-12-12-what-an-album-cover-has-to-do/
 - What a tracklist lets you compare (2026-12-11): https://ipe.rest/journal/en/2026-12-11-what-a-tracklist-lets-you-compare/ - A tracklist shows the order, the titles and where each song sits, but not what the listening feels like.
   - original language: en
   - [en] What a tracklist lets you compare: https://ipe.rest/journal/en/2026-12-11-what-a-tracklist-lets-you-compare/

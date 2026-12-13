@@ -86,6 +86,20 @@ ipe()'s debut concept album: ten ambient lo-fi tracks, "ten letters to the you w
   - ไทย [th] (AI translation): https://ipe.rest/journal/th/
   - Tiếng Việt [vi] (AI translation): https://ipe.rest/journal/vi/
   - Türkçe [tr] (AI translation): https://ipe.rest/journal/tr/
+- The title in your browser tab (2026-12-13): https://ipe.rest/journal/en/2026-12-13-what-the-browser-tab-calls-a-journal-entry/ - An ipe.rest journal entry uses a short browser-tab title and gives its heading more room on the page.
+  - original language: en
+  - [en] The title in your browser tab: https://ipe.rest/journal/en/2026-12-13-what-the-browser-tab-calls-a-journal-entry/
+  - [ko] 브라우저 탭에 적힌 제목: https://ipe.rest/journal/ko/2026-12-13-what-the-browser-tab-calls-a-journal-entry/
+  - [ja] ブラウザーのタブに表示されるタイトル (AI translation): https://ipe.rest/journal/ja/2026-12-13-what-the-browser-tab-calls-a-journal-entry/
+  - [zh-Hant] 瀏覽器分頁上的標題 (AI translation): https://ipe.rest/journal/zh-Hant/2026-12-13-what-the-browser-tab-calls-a-journal-entry/
+  - [es] El título en la pestaña del navegador (AI translation): https://ipe.rest/journal/es/2026-12-13-what-the-browser-tab-calls-a-journal-entry/
+  - [pt-BR] O título na aba do navegador (AI translation): https://ipe.rest/journal/pt-BR/2026-12-13-what-the-browser-tab-calls-a-journal-entry/
+  - [fr] Le titre dans l’onglet du navigateur (AI translation): https://ipe.rest/journal/fr/2026-12-13-what-the-browser-tab-calls-a-journal-entry/
+  - [de] Der Titel im Browser-Tab (AI translation): https://ipe.rest/journal/de/2026-12-13-what-the-browser-tab-calls-a-journal-entry/
+  - [id] Judul di tab peramban (AI translation): https://ipe.rest/journal/id/2026-12-13-what-the-browser-tab-calls-a-journal-entry/
+  - [th] ชื่อเรื่องบนแท็บเบราว์เซอร์ (AI translation): https://ipe.rest/journal/th/2026-12-13-what-the-browser-tab-calls-a-journal-entry/
+  - [vi] Tiêu đề trên thẻ trình duyệt (AI translation): https://ipe.rest/journal/vi/2026-12-13-what-the-browser-tab-calls-a-journal-entry/
+  - [tr] Tarayıcı sekmesindeki başlık (AI translation): https://ipe.rest/journal/tr/2026-12-13-what-the-browser-tab-calls-a-journal-entry/
 - What an album cover has to do (2026-12-12): https://ipe.rest/journal/en/2026-12-12-what-an-album-cover-has-to-do/ - One album cover beside the tracks and player.
   - original language: en
   - [en] What an album cover has to do: https://ipe.rest/journal/en/2026-12-12-what-an-album-cover-has-to-do/

@@ -6,7 +6,15 @@
     <atom:link href="https://ipe.rest/journal/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Notes from ipe(): music, design and how a small studio works. Written in English and Korean.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 12:50:00 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 12:25:00 +0900</lastBuildDate>
+    <item>
+      <title>Two lines in one Dusk Blocks move</title>
+      <link>https://ipe.rest/journal/en/2026-12-14-dusk-blocks-two-lines-in-one-move/</link>
+      <guid isPermaLink="true">https://ipe.rest/journal/en/2026-12-14-dusk-blocks-two-lines-in-one-move/</guid>
+      <pubDate>Mon, 14 Dec 2026 12:25:00 +0900</pubDate>
+      <category>studio</category>
+      <description>In Dusk Blocks, clearing two lines together earns 40 base clear points. Try setting up the same two lines.</description>
+    </item>
     <item>
       <title>The title in your browser tab</title>
       <link>https://ipe.rest/journal/en/2026-12-13-what-the-browser-tab-calls-a-journal-entry/</link>

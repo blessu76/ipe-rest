@@ -86,6 +86,20 @@ ipe()'s debut concept album: ten ambient lo-fi tracks, "ten letters to the you w
   - ไทย [th] (AI translation): https://ipe.rest/journal/th/
   - Tiếng Việt [vi] (AI translation): https://ipe.rest/journal/vi/
   - Türkçe [tr] (AI translation): https://ipe.rest/journal/tr/
+- One song, two versions to send (2026-12-15): https://ipe.rest/journal/en/2026-12-15-one-song-two-versions-to-send/ - Would you send a friend “You’re Not Alone.” in English or Korean? Both are track six on dear(you); vol.1.
+  - original language: en
+  - [en] One song, two versions to send: https://ipe.rest/journal/en/2026-12-15-one-song-two-versions-to-send/
+  - [ko] 한 곡에 두 버전, 어느 쪽을 보낼까: https://ipe.rest/journal/ko/2026-12-15-one-song-two-versions-to-send/
+  - [ja] 一曲に二つのバージョン、どちらを送る？ (AI translation): https://ipe.rest/journal/ja/2026-12-15-one-song-two-versions-to-send/
+  - [zh-Hant] 一首歌，該傳哪個版本？ (AI translation): https://ipe.rest/journal/zh-Hant/2026-12-15-one-song-two-versions-to-send/
+  - [es] Una canción, dos versiones para enviar (AI translation): https://ipe.rest/journal/es/2026-12-15-one-song-two-versions-to-send/
+  - [pt-BR] Uma música, duas versões para enviar (AI translation): https://ipe.rest/journal/pt-BR/2026-12-15-one-song-two-versions-to-send/
+  - [fr] Une chanson, deux versions à partager (AI translation): https://ipe.rest/journal/fr/2026-12-15-one-song-two-versions-to-send/
+  - [de] Ein Lied, zwei Versionen zum Teilen (AI translation): https://ipe.rest/journal/de/2026-12-15-one-song-two-versions-to-send/
+  - [id] Satu lagu, dua versi untuk dibagikan (AI translation): https://ipe.rest/journal/id/2026-12-15-one-song-two-versions-to-send/
+  - [th] เพลงเดียว สองเวอร์ชัน จะส่งอันไหนดี (AI translation): https://ipe.rest/journal/th/2026-12-15-one-song-two-versions-to-send/
+  - [vi] Một bài hát, gửi bản nào đây? (AI translation): https://ipe.rest/journal/vi/2026-12-15-one-song-two-versions-to-send/
+  - [tr] Bir şarkı, hangi kaydı göndersem? (AI translation): https://ipe.rest/journal/tr/2026-12-15-one-song-two-versions-to-send/
 - Two lines in one Dusk Blocks move (2026-12-14): https://ipe.rest/journal/en/2026-12-14-dusk-blocks-two-lines-in-one-move/ - In Dusk Blocks, clearing two lines together earns 40 base clear points. Try setting up the same two lines.
   - original language: en
   - [en] Two lines in one Dusk Blocks move: https://ipe.rest/journal/en/2026-12-14-dusk-blocks-two-lines-in-one-move/

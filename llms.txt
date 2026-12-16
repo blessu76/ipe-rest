@@ -86,6 +86,20 @@ ipe()'s debut concept album: ten ambient lo-fi tracks, "ten letters to the you w
   - ไทย [th] (AI translation): https://ipe.rest/journal/th/
   - Tiếng Việt [vi] (AI translation): https://ipe.rest/journal/vi/
   - Türkçe [tr] (AI translation): https://ipe.rest/journal/tr/
+- What two garden keepsakes remember (2026-12-16): https://ipe.rest/journal/en/2026-12-16-what-two-garden-keepsakes-remember/ - Moss Garden keeps a postcard of the moment you choose and a tree ring record of the year you have played.
+  - original language: en
+  - [en] What two garden keepsakes remember: https://ipe.rest/journal/en/2026-12-16-what-two-garden-keepsakes-remember/
+  - [ko] 정원을 기억하는 두 가지 방법: https://ipe.rest/journal/ko/2026-12-16-what-two-garden-keepsakes-remember/
+  - [ja] 庭を覚えておく二つの方法 (AI translation): https://ipe.rest/journal/ja/2026-12-16-what-two-garden-keepsakes-remember/
+  - [zh-Hant] 記住花園的兩種方式 (AI translation): https://ipe.rest/journal/zh-Hant/2026-12-16-what-two-garden-keepsakes-remember/
+  - [es] Dos formas de recordar un jardín (AI translation): https://ipe.rest/journal/es/2026-12-16-what-two-garden-keepsakes-remember/
+  - [pt-BR] Duas formas de lembrar um jardim (AI translation): https://ipe.rest/journal/pt-BR/2026-12-16-what-two-garden-keepsakes-remember/
+  - [fr] Deux façons de se souvenir d’un jardin (AI translation): https://ipe.rest/journal/fr/2026-12-16-what-two-garden-keepsakes-remember/
+  - [de] Zwei Erinnerungen an einen Garten (AI translation): https://ipe.rest/journal/de/2026-12-16-what-two-garden-keepsakes-remember/
+  - [id] Dua cara mengenang taman (AI translation): https://ipe.rest/journal/id/2026-12-16-what-two-garden-keepsakes-remember/
+  - [th] สองวิธีเก็บความทรงจำจากสวน (AI translation): https://ipe.rest/journal/th/2026-12-16-what-two-garden-keepsakes-remember/
+  - [vi] Hai cách lưu giữ khu vườn (AI translation): https://ipe.rest/journal/vi/2026-12-16-what-two-garden-keepsakes-remember/
+  - [tr] Bir bahçeyi hatırlamanın iki yolu (AI translation): https://ipe.rest/journal/tr/2026-12-16-what-two-garden-keepsakes-remember/
 - One song, two versions to send (2026-12-15): https://ipe.rest/journal/en/2026-12-15-one-song-two-versions-to-send/ - Would you send a friend “You’re Not Alone.” in English or Korean? Both are track six on dear(you); vol.1.
   - original language: en
   - [en] One song, two versions to send: https://ipe.rest/journal/en/2026-12-15-one-song-two-versions-to-send/

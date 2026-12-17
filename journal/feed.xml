@@ -6,7 +6,15 @@
     <atom:link href="https://ipe.rest/journal/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Notes from ipe(): music, design and how a small studio works. Written in English and Korean.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 17:25:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 16:05:00 +0900</lastBuildDate>
+    <item>
+      <title>A shortcut that says where it goes</title>
+      <link>https://ipe.rest/journal/en/2026-12-17-a-shortcut-that-says-where-it-goes/</link>
+      <guid isPermaLink="true">https://ipe.rest/journal/en/2026-12-17-a-shortcut-that-says-where-it-goes/</guid>
+      <pubDate>Thu, 17 Dec 2026 16:05:00 +0900</pubDate>
+      <category>studio</category>
+      <description>The shortcut for “good morning, world” names YouTube and gives you a link to the video if the page doesn’t redirect you.</description>
+    </item>
     <item>
       <title>What two garden keepsakes remember</title>
       <link>https://ipe.rest/journal/en/2026-12-16-what-two-garden-keepsakes-remember/</link>

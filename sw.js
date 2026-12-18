@@ -1,5 +1,5 @@
 // ipe() service worker — installable PWA + offline fallback
-const CACHE = 'ipe-v106';
+const CACHE = 'ipe-v107';
 const CORE = [
   '/', '/index.html',
   '/manifest.webmanifest?v=23',

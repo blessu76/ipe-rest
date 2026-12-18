@@ -86,6 +86,20 @@ ipe()'s debut concept album: ten ambient lo-fi tracks, "ten letters to the you w
   - ไทย [th] (AI translation): https://ipe.rest/journal/th/
   - Tiếng Việt [vi] (AI translation): https://ipe.rest/journal/vi/
   - Türkçe [tr] (AI translation): https://ipe.rest/journal/tr/
+- When a move changes the board (2026-12-18): https://ipe.rest/journal/en/2026-12-18-when-a-move-changes-the-board/ - How Claimball and Tottertop show what a move changes.
+  - original language: en
+  - [en] When a move changes the board: https://ipe.rest/journal/en/2026-12-18-when-a-move-changes-the-board/
+  - [ko] 한 수가 판을 바꿀 때: https://ipe.rest/journal/ko/2026-12-18-when-a-move-changes-the-board/
+  - [ja] 一手で盤面が変わるとき (AI translation): https://ipe.rest/journal/ja/2026-12-18-when-a-move-changes-the-board/
+  - [zh-Hant] 當一步改變局面 (AI translation): https://ipe.rest/journal/zh-Hant/2026-12-18-when-a-move-changes-the-board/
+  - [es] Cuando una jugada cambia el tablero (AI translation): https://ipe.rest/journal/es/2026-12-18-when-a-move-changes-the-board/
+  - [pt-BR] Quando uma jogada muda o tabuleiro (AI translation): https://ipe.rest/journal/pt-BR/2026-12-18-when-a-move-changes-the-board/
+  - [fr] Quand un coup change le plateau (AI translation): https://ipe.rest/journal/fr/2026-12-18-when-a-move-changes-the-board/
+  - [de] Wenn ein Zug das Spielfeld verändert (AI translation): https://ipe.rest/journal/de/2026-12-18-when-a-move-changes-the-board/
+  - [id] Saat satu langkah mengubah papan (AI translation): https://ipe.rest/journal/id/2026-12-18-when-a-move-changes-the-board/
+  - [th] เมื่อการเล่นหนึ่งครั้งเปลี่ยนกระดาน (AI translation): https://ipe.rest/journal/th/2026-12-18-when-a-move-changes-the-board/
+  - [vi] Khi một nước đi đổi thế bàn (AI translation): https://ipe.rest/journal/vi/2026-12-18-when-a-move-changes-the-board/
+  - [tr] Bir hamle oyun alanını değiştirince (AI translation): https://ipe.rest/journal/tr/2026-12-18-when-a-move-changes-the-board/
 - A shortcut that says where it goes (2026-12-17): https://ipe.rest/journal/en/2026-12-17-a-shortcut-that-says-where-it-goes/ - The shortcut for “good morning, world” names YouTube and gives you a link to the video if the page doesn’t redirect you.
   - original language: en
   - [en] A shortcut that says where it goes: https://ipe.rest/journal/en/2026-12-17-a-shortcut-that-says-where-it-goes/

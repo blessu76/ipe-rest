@@ -86,6 +86,20 @@ ipe()'s debut concept album: ten ambient lo-fi tracks, "ten letters to the you w
   - ไทย [th] (AI translation): https://ipe.rest/journal/th/
   - Tiếng Việt [vi] (AI translation): https://ipe.rest/journal/vi/
   - Türkçe [tr] (AI translation): https://ipe.rest/journal/tr/
+- Two ways back to the top (2026-12-19): https://ipe.rest/journal/en/2026-12-19-two-ways-back-to-the-top/ - The logo and the arrow in the ipe() home page footer lead to the same place. Try covering one up before you cut it.
+  - original language: en
+  - [en] Two ways back to the top: https://ipe.rest/journal/en/2026-12-19-two-ways-back-to-the-top/
+  - [ko] 맨 위로 돌아가는 두 가지 길: https://ipe.rest/journal/ko/2026-12-19-two-ways-back-to-the-top/
+  - [ja] ページの先頭に戻る二つの道 (AI translation): https://ipe.rest/journal/ja/2026-12-19-two-ways-back-to-the-top/
+  - [zh-Hant] 回到頁首的兩條路 (AI translation): https://ipe.rest/journal/zh-Hant/2026-12-19-two-ways-back-to-the-top/
+  - [es] Dos caminos para volver arriba (AI translation): https://ipe.rest/journal/es/2026-12-19-two-ways-back-to-the-top/
+  - [pt-BR] Dois caminhos de volta ao topo (AI translation): https://ipe.rest/journal/pt-BR/2026-12-19-two-ways-back-to-the-top/
+  - [fr] Deux chemins pour remonter (AI translation): https://ipe.rest/journal/fr/2026-12-19-two-ways-back-to-the-top/
+  - [de] Zwei Wege zurück nach oben (AI translation): https://ipe.rest/journal/de/2026-12-19-two-ways-back-to-the-top/
+  - [id] Dua cara kembali ke atas (AI translation): https://ipe.rest/journal/id/2026-12-19-two-ways-back-to-the-top/
+  - [th] สองทางกลับขึ้นด้านบน (AI translation): https://ipe.rest/journal/th/2026-12-19-two-ways-back-to-the-top/
+  - [vi] Hai lối trở về đầu trang (AI translation): https://ipe.rest/journal/vi/2026-12-19-two-ways-back-to-the-top/
+  - [tr] Sayfanın başına dönmenin iki yolu (AI translation): https://ipe.rest/journal/tr/2026-12-19-two-ways-back-to-the-top/
 - When a move changes the board (2026-12-18): https://ipe.rest/journal/en/2026-12-18-when-a-move-changes-the-board/ - How Claimball and Tottertop show what a move changes.
   - original language: en
   - [en] When a move changes the board: https://ipe.rest/journal/en/2026-12-18-when-a-move-changes-the-board/

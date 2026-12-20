@@ -6,7 +6,15 @@
     <atom:link href="https://ipe.rest/journal/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Notes from ipe(): music, design and how a small studio works. Written in English and Korean.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 17:30:00 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 17:30:00 +0900</lastBuildDate>
+    <item>
+      <title>What waits at the end of an entry</title>
+      <link>https://ipe.rest/journal/en/2026-12-20-what-waits-at-the-end-of-an-entry/</link>
+      <guid isPermaLink="true">https://ipe.rest/journal/en/2026-12-20-what-waits-at-the-end-of-an-entry/</guid>
+      <pubDate>Sun, 20 Dec 2026 17:30:00 +0900</pubDate>
+      <category>studio</category>
+      <description>Each journal entry ends with its two neighbors and the three newest entries. The links can change while the entry’s date stays put.</description>
+    </item>
     <item>
       <title>Two ways back to the top</title>
       <link>https://ipe.rest/journal/en/2026-12-19-two-ways-back-to-the-top/</link>

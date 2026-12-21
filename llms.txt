@@ -86,6 +86,20 @@ ipe()'s debut concept album: ten ambient lo-fi tracks, "ten letters to the you w
   - ไทย [th] (AI translation): https://ipe.rest/journal/th/
   - Tiếng Việt [vi] (AI translation): https://ipe.rest/journal/vi/
   - Türkçe [tr] (AI translation): https://ipe.rest/journal/tr/
+- The fonts we send draw only Latin letters (2026-12-21): https://ipe.rest/journal/en/2026-12-21-the-fonts-we-send-draw-only-latin-letters/ - ipe.rest sends its own fonts for Latin letters only. Korean, Japanese, Chinese, Hindi, Arabic and Russian use a font on your device.
+  - original language: en
+  - [en] The fonts we send draw only Latin letters: https://ipe.rest/journal/en/2026-12-21-the-fonts-we-send-draw-only-latin-letters/
+  - [ko] 우리가 보내는 글꼴은 라틴 문자만 그립니다: https://ipe.rest/journal/ko/2026-12-21-the-fonts-we-send-draw-only-latin-letters/
+  - [ja] 私たちが送るフォントはラテン文字しか描かない (AI translation): https://ipe.rest/journal/ja/2026-12-21-the-fonts-we-send-draw-only-latin-letters/
+  - [zh-Hant] 我們送出的字型只畫拉丁字母 (AI translation): https://ipe.rest/journal/zh-Hant/2026-12-21-the-fonts-we-send-draw-only-latin-letters/
+  - [es] Nuestras fuentes solo dibujan letras latinas (AI translation): https://ipe.rest/journal/es/2026-12-21-the-fonts-we-send-draw-only-latin-letters/
+  - [pt-BR] Nossas fontes desenham só letras latinas (AI translation): https://ipe.rest/journal/pt-BR/2026-12-21-the-fonts-we-send-draw-only-latin-letters/
+  - [fr] Nos polices ne dessinent que des lettres latines (AI translation): https://ipe.rest/journal/fr/2026-12-21-the-fonts-we-send-draw-only-latin-letters/
+  - [de] Unsere Schriften zeichnen nur lateinische Buchstaben (AI translation): https://ipe.rest/journal/de/2026-12-21-the-fonts-we-send-draw-only-latin-letters/
+  - [id] Fon yang kami kirim hanya menggambar huruf Latin (AI translation): https://ipe.rest/journal/id/2026-12-21-the-fonts-we-send-draw-only-latin-letters/
+  - [th] ฟอนต์ที่เราส่งไปวาดได้แค่อักษรละติน (AI translation): https://ipe.rest/journal/th/2026-12-21-the-fonts-we-send-draw-only-latin-letters/
+  - [vi] Phông chữ chúng tôi gửi chỉ vẽ chữ Latinh (AI translation): https://ipe.rest/journal/vi/2026-12-21-the-fonts-we-send-draw-only-latin-letters/
+  - [tr] Gönderdiğimiz yazı tipleri yalnızca Latin harfleri çizer (AI translation): https://ipe.rest/journal/tr/2026-12-21-the-fonts-we-send-draw-only-latin-letters/
 - What waits at the end of an entry (2026-12-20): https://ipe.rest/journal/en/2026-12-20-what-waits-at-the-end-of-an-entry/ - Each journal entry ends with its two neighbors and the three newest entries. The links can change while the entry’s date stays put.
   - original language: en
   - [en] What waits at the end of an entry: https://ipe.rest/journal/en/2026-12-20-what-waits-at-the-end-of-an-entry/

@@ -46,6 +46,11 @@ esc = J.esc
 LEGAL_PATH = {("privacy", "en"): "/en/legal/privacy/", ("privacy", "ko"): "/ko/legal/privacy/", ("terms", "en"): "/en/legal/terms/", ("terms", "ko"): "/ko/legal/terms/"}
 LEGAL_SRC = {("privacy", "en"): "privacy.en.html", ("privacy", "ko"): "privacy.ko.html", ("terms", "en"): "terms.en.html", ("terms", "ko"): "terms.ko.html"}
 LEGAL_REWRITE = (("/en/privacy/", "/en/legal/privacy/"), ("/ko/privacy/", "/ko/legal/privacy/"), ("/en/terms/", "/en/legal/terms/"), ("/ko/terms/", "/ko/legal/terms/"))
+# each /legal/<page>/ chooser shows that page's own current version (privacy moved to v1.4 on 2026-12-28, terms is still v1.3)
+LEGAL_CHOOSER_VERSION = {
+    "privacy": "ipe() — 한국어 / English · 최초 시행 2026-07-26 (v1.0) · 현행 v1.4 (2026-12-28 시행) / First effective 2026-07-26 (v1.0) · Current v1.4 (effective 2026-12-28)",
+    "terms": "ipe() — 한국어 / English · 최초 시행 2026-07-26 (v1.0) · 현행 v1.3 (2026-11-16 시행) / First effective 2026-07-26 (v1.0) · Current v1.3 (effective 2026-11-16)",
+}
 # old addresses -> 1-hop stubs: (path, lang, title, target)
 LEGAL_STUBS = (("privacy", "en", "Privacy policy — ipe()", "/en/legal/privacy/"), ("en/privacy", "en", "Privacy policy — ipe()", "/en/legal/privacy/"),
                ("ko/privacy", "ko", "개인정보처리방침 — ipe()", "/ko/legal/privacy/"), ("terms", "en", "Terms of use — ipe()", "/en/legal/terms/"),
@@ -202,7 +207,7 @@ def render_legal_chooser(p, data, ui):
     cl = [("x-default", en_url), ("en", en_url), ("ko", ko_url)]
     rows = [("ko", ko_url, ko["title"]), ("en", en_url, en["title"])]
     head = J._chooser_head(en["title"], en["description"], en_url, cl, "website", "en_US", [page])
-    body = J._chooser_body(en["title"], "ipe() — 한국어 / English · 최초 시행 2026-07-26 (v1.0) · 현행 v1.3 (2026-11-16 시행) / First effective 2026-07-26 (v1.0) · Current v1.3 (effective 2026-11-16)", rows, dict(ui["en"], eyebrow=ui["en"].get(p, p)), "en", cl)
+    body = J._chooser_body(en["title"], LEGAL_CHOOSER_VERSION[p], rows, dict(ui["en"], eyebrow=ui["en"].get(p, p)), "en", cl)
     return "\n".join(head) + "\n" + body
 
 

@@ -243,11 +243,12 @@ html[dir="rtl"] .ai-note strong{margin-inline-end:4px}
     <tr><td>v1.1</td><td>2026-09-17</td><td>Dane's review applied: pawstcard removed from scope, advertising-ID claim removed, contact column and refusal wording template added to the transfer table, security measures table, fuller rights procedure, change-notice periods, speech recognition and permission corrections</td></tr>
     <tr><td>v1.2</td><td>2026-11-11</td><td>privacy officer and contact (privacy@ipe.rest) fixed, operator shown as an individual developer, Hugging Face and Google Fonts added to the transfer table with refusal wording, security table tidied (no small-operator exemption claimed), change notice 7/30 days fixed, Dane’s re-check (4 warnings, 6 suggestions) applied</td></tr>
     <tr><td>v1.3</td><td>2026-11-16</td><td>comment feature (journal comments) clauses added</td></tr>
+    <tr><td>v1.4</td><td>2026-12-28</td><td>Tottertop leaderboard opt-in, retention, deletion and service providers (announced 2026-12-21)</td></tr>
     </tbody>
     </table></div>
-    <p class="stamp"><span>First effective <time datetime="2026-07-26">2026-07-26</time> (v1.0) · Current v1.3 (effective <time datetime="2026-11-16">2026-11-16</time>)</span></p>
+    <p class="stamp"><span>First effective <time datetime="2026-07-26">2026-07-26</time> (v1.0) · Current v1.4 (effective <time datetime="2026-12-28">2026-12-28</time>)</span></p>
     <p>ipe() (“we”) respects your privacy and follows applicable law, including Korea’s Personal Information Protection Act. This policy explains what information our websites and mobile apps handle and how.</p>
-    <p><strong>The short version</strong>: services covered by this policy do not ask for accounts, names or phone numbers. Our websites measure visits with Google Analytics 4 (some sites also with Cloudflare Web Analytics), and we currently show no ads. Our apps mostly keep data on your device, and the apps covered today use no advertising SDK; exceptions are in Appendix B. We do not sell personal information.</p>
+    <p><strong>The short version</strong>: services covered by this policy do not ask for accounts, names or phone numbers. Our websites measure visits with Google Analytics 4 (some sites also with Cloudflare Web Analytics), and we currently show no ads. Our apps mostly keep data on your device, and the apps covered today use no advertising SDK. <strong>Tottertop sends and looks up leaderboard data, and displays nicknames and results, only after you opt in. You can use the game without joining.</strong> Exceptions are in Appendix B. We do not sell personal information.</p>
     <h2>1. Who is responsible</h2>
     <div class="tbl"><table>
     <thead><tr><th>Item</th><th>Detail</th></tr></thead>
@@ -260,7 +261,7 @@ html[dir="rtl"] .ai-note strong{margin-inline-end:4px}
     </table></div>
     <h2>2. Where this policy applies</h2>
     <ul>
-      <li><strong>Websites</strong>: ipe.rest and every *.ipe.rest subdomain (play, idle, draft, still, iltonggi, inkisle, sunmeld, claimball, tilttower, mossgarden, blockfit, marblebottle and any added later). <strong>pawstcard is excluded.</strong></li>
+      <li><strong>Websites</strong>: ipe.rest and every *.ipe.rest subdomain (play, idle, draft, still, iltonggi, inkisle, sunmeld, claimball, tottertop, mossgarden, blockfit, marblebottle and any added later). <strong>pawstcard is excluded.</strong></li>
       <li><strong>Mobile apps</strong>: apps ipe() distributes through the App Store and Google Play: still, draft, idle, Ilton (일통기), Inkisle (잉크아일), Patchland, Tottertop, Moss Garden, Blockfit, etc. (checked in repos 2026-11-13; apps added later included). <strong>pawstcard is covered by its own policy and is outside this common policy.</strong></li>
       <li>Services differ in what they handle. The tables in Appendices A and B state the facts per service; to the extent we have checked, a service does not collect what its row does not list (parts not fully audited, such as third-party native code, are noted at the end of Appendix B). If the body and a table differ, the more specific table controls.</li>
       <li>If a service shows a more specific notice (for example an in-app permission prompt), read it together with this policy.</li>
@@ -275,14 +276,15 @@ html[dir="rtl"] .ai-note strong{margin-inline-end:4px}
     <tr><td>Email to us</td><td>your email address and what you write</td><td>reply and handle your request</td><td>up to 1 year after resolution; deleted at once on request</td></tr>
     <tr><td>Journal comments (websites that offer comments)</td><td>nickname (up to 30 characters), comment text (up to 500 characters), language, time of posting, report count and hidden status, a random value identifying the posting browser (not information that identifies you, but it can link comments from the same browser), last-post time for spam control. We do not collect email, accounts or date of birth</td><td>display comments, handle reports, prevent spam</td><td>comments: while posted (deleted promptly on request or for breach); hidden comments: deleted or restored within about 90 days of hiding; spam-control values: cleaned up regularly (at least once a year)</td></tr>
     <tr><td>Browser storage</td><td>language, theme, preferences (stays on your device, never sent to us)</td><td>remember your settings</td><td>until you clear it</td></tr>
-    <tr><td>On-device app data</td><td>game progress, settings, history (stored on the device only)</td><td>provide the app</td><td>until you delete the app or its data</td></tr>
+    <tr><td>On-device app data</td><td>local copies of progress, settings and results</td><td>provide app features</td><td>until you remove the app or clear its data. See Appendix B for server records and synced data</td></tr>
+    <tr><td>Tottertop online leaderboards (only with opt-in)</td><td>after the user opts in: random player ID per installation, nickname, mode, period, score, floors, total stars and elapsed time, platform, app version, request, submission and update times, submission count</td><td>retrieve and publish rankings, update bests, change names, delete records and limit excessive requests</td><td>Daily and weekly resets do not delete records. We may retain them until we process a deletion request or discontinue the leaderboard service (Appendix B).</td></tr>
     <tr><td>Service-specific app data</td><td><strong>see Appendix B</strong> (voice input, camera/photos, biometrics, purchase receipts — some apps only)</td><td>provide that feature</td><td>stated per service in Appendix B</td></tr>
     <tr><td>In-app purchases</td><td>Apple/Google process payment. We never receive card details; we only learn whether a purchase is valid</td><td>unlock paid features, restore purchases</td><td>while the purchase/subscription lasts + statutory retention</td></tr>
     <tr><td>Technical request data</td><td>IP address etc., generated automatically by hosting (GitHub Pages) and servers</td><td>run and secure the service</td><td>server logs we keep: 3 months. Logs kept by processors (GitHub etc.) follow their own policies</td></tr>
     </tbody>
     </table></div>
     <p>Records we must keep by law (e.g. e-commerce payment/contract records) are kept for the statutory period (Korea’s E-Commerce Act: contract/withdrawal records 5 years, payment and supply records 5 years, consumer complaint/dispute records 3 years). In-app purchases are processed by the stores, so we may hold no payment records ourselves; the periods apply only if we do.</p>
-    <p><strong>What we do not collect</strong>: services covered by this policy do not ask for names, phone numbers, national ID numbers or account passwords, and create no accounts (the nickname and comment text you enter when commenting are described in section 4-2). We do not collect precise location or contacts. Apps that use device features such as camera, photos or microphone are listed in Appendix B; we do not send that content to our servers (voice input in still may be passed to Apple/Google, see section 6).</p>
+    <p><strong>What we do not collect</strong>: services covered by this policy do not ask for real names, phone numbers, national ID numbers or account passwords, and do not create app or website accounts. Section 4-2 and Appendix B explain nicknames for journal comments and Tottertop respectively. We do not collect precise location or contacts. Apps that use device features such as camera, photos or microphone are listed in Appendix B; we do not send that content to our servers (voice input in still may be passed to Apple/Google, see section 6).</p>
     <h2>4. Cookies, analytics and advertising</h2>
     <ol>
       <li><strong>Google Analytics 4</strong> sets cookies (<code>_ga</code>, up to two years) to count visits. We do not put directly identifying information such as names or emails into analytics. Google may nevertheless process cookie identifiers and IP-based data.</li>
@@ -303,7 +305,7 @@ html[dir="rtl"] .ai-note strong{margin-inline-end:4px}
       <li><strong>International transfers.</strong> The comment store is hosted by Google LLC (Firebase) and may be processed on servers outside Korea, including the United States. After you tick the box, your browser communicates with those servers directly (table in section 6). To decline, do not tick the box or do not use comments; you then cannot read or write comments.</li>
     </ul>
     <h2>5. Sharing with third parties</h2>
-    <p>We do not sell personal information and do not provide it to third parties, except where the law requires. In some features, such as voice input, data may however pass to companies such as Apple or Google; see section 6.</p>
+    <p>We do not sell personal information. Journal comments are public as described in section 4-2. Other players can see nicknames and results on Tottertop’s online leaderboards (Appendix B). Apart from these disclosures and those required by law, we do not provide personal information to third parties. Section 6 explains how service providers process data.</p>
     <h2>6. Processors and transfers abroad</h2>
     <p>The following providers handle data as needed to run the services and may process it on servers outside Korea (e.g. the United States). Only providers we actually use are listed.</p>
     <div class="tbl"><table>
@@ -313,6 +315,7 @@ html[dir="rtl"] .ai-note strong{margin-inline-end:4px}
     <tr><td>Google LLC (Google Fonts)</td><td>font delivery</td><td>IP and request technical data when fonts are requested</td><td>when you visit a page that loads fonts externally (still, draft, part of iltonggi)</td><td>US and others</td><td>per Google policy</td><td>contact given at policies.google.com/privacy</td></tr>
     <tr><td>Google LLC (Firebase Firestore) — journal comment storage</td><td>store and display comments</td><td>items in the journal comments row of section 3, plus request technical data such as IP address</td><td>when you read or write comments after ticking the 16+/Terms box (nothing is sent before you tick)</td><td>US and others</td><td>retention in the section 3 journal comments row (server logs per Google policy)</td><td>contact given at policies.google.com/privacy</td></tr>
     <tr><td>Cloudflare, Inc.</td><td>web analytics</td><td>aggregate performance metrics</td><td>on visit</td><td>US and others</td><td>aggregate</td><td>contact given at cloudflare.com/privacypolicy</td></tr>
+    <tr><td>Cloudflare (Workers and D1)</td><td>process Tottertop requests, store and retrieve scores and protect the service</td><td>relevant leaderboard data from section 3 and connection data such as IP addresses</td><td>over HTTPS during automatic lookups, submissions, retries, name changes and deletion requests</td><td>processing may occur outside Korea depending on routing and storage location</td><td>sections 3 and Appendix B for records, provider terms for connection and security logs</td><td><a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare privacy contact</a></td></tr>
     <tr><td>GitHub, Inc. (GitHub Pages)</td><td>web hosting</td><td>IP and request technical data</td><td>on visit</td><td>US</td><td>per GitHub policy</td><td>contact given in GitHub’s privacy statement (docs.github.com)</td></tr>
     <tr><td>Hugging Face, Inc.</td><td>on-device model file download (still, draft)</td><td>IP and request technical data when downloading</td><td>when an app downloads the model</td><td>US and others</td><td>per its policy</td><td>contact given at huggingface.co/privacy</td></tr>
     <tr><td>Apple Inc. / Google LLC (stores)</td><td>app distribution, in-app purchase processing</td><td>purchase/subscription status</td><td>at purchase</td><td>US and others</td><td>per store policy</td><td>contact given at apple.com/legal/privacy · policies.google.com/privacy</td></tr>
@@ -322,37 +325,40 @@ html[dir="rtl"] .ai-note strong{margin-inline-end:4px}
     <p><strong>How to refuse the transfer, and the procedure</strong></p>
     <ul>
       <li>Method: web — block cookies in your browser or use the Analytics opt-out add-on. Apps — do not use still’s voice input or the model download.</li>
+      <li>Tottertop sends or looks up leaderboard data only after opt-in. Turn off “Online leaderboard participation” in Settings to stop further transfers and lookups; you may separately choose whether to delete server records (Appendix B).</li>
       <li>Procedure: apply the method yourself, or ask at the contact in section 1 (privacy@ipe.rest).</li>
       <li>If you refuse: that function (visit statistics, voice input, model download, etc.) is unavailable. A transfer that is essential to providing the service, such as web hosting, cannot be refused; in that case please stop using that service.</li>
     </ul>
     <h2>7. Deletion</h2>
     <p>When the purpose is fulfilled or retention ends, we delete data without delay, by methods that prevent recovery. Data stored only on your device disappears when you delete the app.</p>
+    <p><strong>Tottertop leaderboard records</strong> are managed separately. Uninstalling Tottertop does not remove server records. Records deleted from the active database may remain in recovery copies until those copies are rotated.</p>
     <h2>8. Your rights</h2>
     <p>You may at any time request access, correction, deletion or suspension of processing, and withdraw consent.</p>
     <ul>
       <li><strong>How to ask</strong>: write to the contact in section 1 (privacy@ipe.rest); we tell you the outcome within 10 days.</li>
+      <li><strong>Tottertop</strong> offers in-app deletion (Appendix B). If you lose your device or cannot delete records in the app, contact privacy@ipe.rest. Without the installation ID we may be unable to verify which records belong to you from a nickname alone.</li>
       <li><strong>Representatives</strong>: a legal guardian or an authorised representative may make the request, and we may ask for proof of the authority (e.g. a power of attorney).</li>
       <li><strong>If we decline</strong>: we tell you the reason and how to object. Analytics (GA4) data is not tied to your name or email, so in some cases we cannot locate an individual’s records; in that case it may be impractical to act, and we may decline and tell you why. Email correspondence we can locate and delete.</li>
       <li><strong>Objection</strong>: if you disagree with the outcome you may ask again at the same address and apply for relief to the bodies in section 11.</li>
       <li>If you are in the EEA, UK or Switzerland you also have GDPR rights (objection, portability, complaint to a supervisory authority).</li>
     </ul>
     <h2>9. Children</h2>
-    <p>Our services are not directed to children under 14 in Korea (or under 13 in the US under COPPA, under the age set by your country within 13–16 in the EU under GDPR, or the minimum age in your region), and we do not knowingly collect their personal information or knowingly show them personalised ads. Journal comments are for people aged 16 or over (section 4-2). If we learn we have, we delete it promptly. Our apps are rated for users aged 16 and over, and we do not apply to Google Play’s “Designed for Families” program.</p>
+    <p>Our services are not directed to children under 14 in Korea (or under 13 in the US under COPPA, under the age set by your country within 13–16 in the EU under GDPR, or the minimum age in your region), and we do not knowingly collect their personal information or knowingly show them personalised ads. Journal comments are for people aged 16 or over (section 4-2). If we learn we have, we delete it promptly. Our apps are rated for users aged 16 and over, and we do not apply to Google Play’s “Designed for Families” program. Tottertop is intended for people aged 16 and over. Players under 16 or their legal guardians can ask us to delete their records using the contact in section 1.</p>
     <h2>10. Security</h2>
-    <p>We design the services to collect almost no personal information and take the basic measures below.</p>
+    <p>We take the following steps to protect personal information.</p>
     <div class="tbl"><table>
     <thead><tr><th>Measure</th><th>Status</th></tr></thead>
     <tbody>
     <tr><td>Access rights</td><td>only one person, the privacy officer, has access.</td></tr>
     <tr><td>Encryption</td><td>HTTPS in transit</td></tr>
-    <tr><td>Own servers / storage</td><td>no servers of our own (hosting is by processors). The only stored personal data is mail correspondence and analytics-tool data</td></tr>
+    <tr><td>Hosting and storage</td><td>We use hosting providers. Stored data includes email enquiries, analytics data, journal comments and Tottertop leaderboard records as described in sections 3 and 6.</td></tr>
     <tr><td>Internal management plan, access logs, security software</td><td>Run to a scope suited to a small operation; will be added to this table as they are put in place after business registration</td></tr>
     </tbody>
     </table></div>
     <h2>11. Complaints</h2>
     <p>KISA Privacy Infringement Report Center (privacy.kisa.or.kr, 118), Personal Information Dispute Mediation Committee (kopico.go.kr, 1833-6972), Supreme Prosecutors’ Office (spo.go.kr, 1301), National Police Agency Cyber Bureau (ecrm.police.go.kr, 182).</p>
     <h2>12. Changes</h2>
-    <p>If this policy changes, we announce it at the canonical address (https://ipe.rest/legal) and in the app or site 7 days before it takes effect. For changes that disadvantage you or materially affect your rights we give 30 days’ notice. Past versions are available on request (privacy@ipe.rest).</p>
+    <p>This revision (v1.4) is announced on 2026-12-21 and takes effect on 2026-12-28 (7 days’ notice). If this policy changes, we announce it at the canonical address (https://ipe.rest/legal) and in the app or site 7 days before it takes effect. For changes that disadvantage you or materially affect your rights we give 30 days’ notice. Past versions are available on request (privacy@ipe.rest).</p>
     <hr>
     <h2>Appendix A — Websites (checked in repos 2026-11-13; [unverified] = deployed page not checked)</h2>
     <div class="tbl"><table>
@@ -371,7 +377,7 @@ html[dir="rtl"] .ai-note strong{margin-inline-end:4px}
     </table></div>
     <p>No ad code was found in the source of any other site either (2026-11-13).</p>
     <p>pawstcard (app and landing site) is outside this common policy — own policy separately (on hold).</p>
-    <h2>Appendix B — Apps (checked in pubspec/source 2026-11-13; Info.plist and code checked for still and draft)</h2>
+    <h2>Appendix B — Apps (Tottertop checked 2026-12-20, other apps checked in pubspec/source 2026-11-13; Info.plist and code checked for still and draft)</h2>
     <div class="tbl"><table>
     <thead><tr><th>App</th><th>Analytics/crash</th><th>Ads</th><th>In-app purchase</th><th>Device features / permissions</th><th>Server calls</th><th>Account</th></tr></thead>
     <tbody>
@@ -381,11 +387,23 @@ html[dir="rtl"] .ai-note strong{margin-inline-end:4px}
     <tr><td>Ilton (F-018)</td><td>none</td><td>none</td><td>none</td><td>none</td><td>none found (no URLs in source)</td><td>none</td></tr>
     <tr><td>Inkisle (F-019)</td><td>none</td><td>none</td><td>none</td><td>none</td><td>none found</td><td>none</td></tr>
     <tr><td>Patchland (F-023)</td><td>none</td><td>none</td><td>none</td><td>none</td><td>none found</td><td>none</td></tr>
-    <tr><td>Tottertop (F-026)</td><td>none</td><td>none</td><td>none</td><td>none</td><td>none found</td><td>none</td></tr>
+    <tr><td>Tottertop (F-026)</td><td>none</td><td>none</td><td>none</td><td>internet access, Game Center and iCloud on iOS</td><td>after opt-in only, transfers and looks up installation ID, nickname, game results, platform, version and submission data for online leaderboards. Nicknames and results are public (details below)</td><td>no app account required</td></tr>
     <tr><td>Moss Garden (F-027)</td><td>none</td><td>none</td><td>none</td><td>none</td><td>none found</td><td>none</td></tr>
     <tr><td>Blockfit (F-028)</td><td>none</td><td>none</td><td>none</td><td>none</td><td>none found</td><td>none</td></tr>
     </tbody>
     </table></div>
+    <h2>Tottertop online leaderboards</h2>
+    <p>This section applies to versions of Tottertop with online leaderboards starting with 1.3.0. You do not need to sign up or provide an email address. Leaderboard processing starts only if you opt in; you can use the rest of the game without joining. The app shows no ads. We do not use leaderboard data for advertising or to track activity across apps or websites.</p>
+    <p><strong>When does the app send data?</strong> On the first launch of version 1.3.0, both new and updated installations show an opt-in prompt on the home screen. Only after you choose “Join” does the app check your ranks using a random player ID for this installation and may upload existing results for the current day in Today’s tower, the current week in This week’s tower and your Tilt-Free Zone total. It sends later results when you finish a scored round or improve your zone total. If you choose “Do not join,” it does not look up or send leaderboard data; pending results stay on your device.</p>
+    <p><strong>What can others see?</strong> After you opt in, the app sends your player ID, nickname, game mode, score or floors, platform and app version. Where applicable, it also sends the date or week you started a challenge, total stars and total elapsed time in the Tilt-Free Zone. Other players can see your nickname, rank, score or floors, iOS or Android indicator and any available star and time totals on each leaderboard by mode and period. Your nickname may come from your device or be generated automatically. Keep real names and contact details out of it. A name change can also update earlier results for this installation.</p>
+    <p><strong>What stays off the public list?</strong> The player ID that links your results, app version, request, submission and update times, and submission counts stay off the public list. The app sends the request time. The server records submission and update times and counts submissions to verify requests and limit repeated submissions. The leaderboard database does not store IP addresses. Cloudflare may process connection data such as IP addresses for delivery and security (section 6).</p>
+    <p><strong>Consent and withdrawal</strong> Consent is the legal basis for collecting, using and publicly displaying leaderboard information. On first launch, you must choose “Join” before leaderboard processing begins. You can use the game without joining. Turn off “Online leaderboard participation” in Settings to immediately stop further lookups and transfers. When turning it off, you can separately choose whether to delete server records. If you request deletion, the app sends a deletion request; otherwise existing server records may remain for the retention period below. Pending on-device results are not sent unless you opt in again.</p>
+    <p><strong>Retention and deletion</strong></p>
+    <p>Daily and weekly resets do not automatically erase earlier results. We may keep period results, all-time bests, nicknames and rate-limit records until we process a deletion request or discontinue the leaderboard service. Before uninstalling, turn off “Online leaderboard participation” in Settings and choose to delete server records while online. If deletion fails, check your connection and try again. If you cannot delete records yourself, contact privacy@ipe.rest.</p>
+    <p>Successful deletion removes this installation’s Tottertop results, leaderboard nickname and rate-limit records from the active database. The app creates a new ID and a default leaderboard name. Previously loaded lists may briefly show old results. <strong>New rounds may appear again.</strong> Your next Tilt-Free Zone total may include earlier results still on the device. Local progress, your in-game nickname, other installations and Apple service records are managed separately.</p>
+    <p><strong>iOS and sharing</strong></p>
+    <p>Depending on your Apple service settings, the app may submit scores to Game Center and sync progress through iCloud. Some synced results may count toward online rankings. If you share a result, the app you choose receives the result image and score text.</p>
+    <h2>Reading the Appendix B table</h2>
     <p>Apps not in this table (no repo yet, or not yet released) are added here first, before release.</p>
     <p>pawstcard (F-016) is not in this table — own policy separately (on hold).</p>
     <p>Note: “none” means pubspec dependencies and URLs under <code>lib/</code> were checked; a full audit of third-party native code, merged AndroidManifest and iOS settings was not done [unverified]. “Ads: none” means no advertising SDK dependency.</p>

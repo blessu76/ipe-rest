@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The shared code we copy in and check — ipe() journal</title>
+<meta name="ipe:title-en" content="The shared code we copy in and check — ipe() journal">
+<meta name="ipe:title-ko" content="들여와서 확인하는 공용 코드 — ipe() 저널">
+<meta name="description" content="Some code on ipe.rest comes from a shared kit. The site keeps a copy pinned to one tag, and a test checks every file’s fingerprint.">
+<meta name="ipe:excerpt-en" content="Some of the code behind this site was written somewhere else. The site keeps a copy, writes down where it came from, and checks it every time.">
+<meta name="ipe:excerpt-ko" content="이 사이트를 움직이는 코드 일부는 다른 곳에서 썼습니다. 사이트는 그 복사본을 두고, 어디서 왔는지 적어 두고, 매번 확인합니다.">
+<meta name="ipe:published-at" content="2026-12-22T12:45+09:00">
+<meta name="ipe:category" content="studio">
+<meta name="ipe:original" content="en">
+<meta name="ipe:description-ko" content="ipe.rest 코드 일부는 공용 킷에서 옵니다. 사이트는 태그 하나에 고정한 복사본을 두고, 시험이 파일마다 지문을 대조합니다.">
+<meta name="ipe:abstract-ko" content="ipe.rest 는 공용 웹 킷의 복사본을 vendor/ipe_web_kit 에 두고, 이 복사본은 릴리스 태그에서만 받습니다. 표식 파일이 태그와 커밋을 적고, 목록 파일이 22개 파일마다 SHA-256 지문을 적으며, 파일이 빠지거나 더해지거나 고쳐지면 시험이 실패합니다. 바꿀 것은 킷에서 고쳐 새 태그로 들여옵니다.">
+<meta name="author" content="ipe()">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="theme-color" content="#fbfcfe">
+<link rel="canonical" href="https://ipe.rest/journal/2026-12-22-the-shared-code-we-copy-in-and-check/">
+<link rel="manifest" href="/manifest.webmanifest?v=23">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png?v=23">
+<link rel="apple-touch-icon" href="/icon-180.png?v=23">
+<link rel="preload" href="/fonts/inter-400.woff2?v=23" as="font" type="font/woff2" crossorigin>
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="ipe()">
+<meta property="og:title" content="The shared code we copy in and check">
+<meta property="og:description" content="Some code on ipe.rest comes from a shared kit. The site keeps a copy pinned to one tag, and a test checks every file’s fingerprint.">
+<meta property="og:url" content="https://ipe.rest/journal/2026-12-22-the-shared-code-we-copy-in-and-check/">
+<meta property="og:image" content="https://ipe.rest/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="article:published_time" content="2026-12-22">
+<meta property="article:modified_time" content="2026-12-22">
+<meta property="article:section" content="studio">
+<meta property="article:author" content="ipe()">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The shared code we copy in and check">
+<meta name="twitter:description" content="Some code on ipe.rest comes from a shared kit. The site keeps a copy pinned to one tag, and a test checks every file’s fingerprint.">
+<meta name="twitter:image" content="https://ipe.rest/og-image.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "@id": "https://ipe.rest/journal/2026-12-22-the-shared-code-we-copy-in-and-check/#article",
+  "headline": "The shared code we copy in and check",
+  "alternativeHeadline": "들여와서 확인하는 공용 코드",
+  "description": "Some code on ipe.rest comes from a shared kit. The site keeps a copy pinned to one tag, and a test checks every file’s fingerprint.",
+  "abstract": "ipe.rest keeps a copy of a shared web kit in vendor/ipe_web_kit, taken only from a release tag. A stamp records the tag and its commit, a manifest lists a SHA-256 fingerprint for each of its 22 files, and a test fails if any file is missing, added or modified. Changes are made in the kit and brought in as a new tag.",
+  "datePublished": "2026-12-22",
+  "dateModified": "2026-12-22",
+  "image": {
+    "@type": "ImageObject",
+    "url": "https://ipe.rest/og-image.png",
+    "width": 1200,
+    "height": 630
+  },
+  "thumbnailUrl": "https://ipe.rest/og-image.png",
+  "url": "https://ipe.rest/journal/2026-12-22-the-shared-code-we-copy-in-and-check/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://ipe.rest/journal/2026-12-22-the-shared-code-we-copy-in-and-check/"
+  },
+  "articleSection": "studio",
+  "keywords": "ipe(), journal, shared web kit, vendored copy, release tag, SHA-256 manifest",
+  "isAccessibleForFree": true,
+  "author": {
+    "@type": "Organization",
+    "@id": "https://ipe.rest/#organization",
+    "name": "ipe()",
+    "url": "https://ipe.rest/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://ipe.rest/#organization",
+    "name": "ipe()",
+    "url": "https://ipe.rest/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://ipe.rest/icon-512.png"
+    }
+  },
+  "about": [
+    {
+      "@type": "Organization",
+      "@id": "https://ipe.rest/#organization",
+      "name": "ipe()",
+      "alternateName": [
+        "ipe",
+        "idle process",
+        "아이프"
+      ],
+      "url": "https://ipe.rest/"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Vendored web kit copy",
+      "description": "The copy of ipe's shared web kit kept in the ipe.rest repository, taken from one release tag and checked file by file against a list of SHA-256 fingerprints."
+    }
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "name": "ipe() journal",
+      "url": "https://ipe.rest/journal/"
+    },
+    {
+      "@type": "WebPage",
+      "name": "ipe() sitemap",
+      "url": "https://ipe.rest/sitemap.xml"
+    }
+  ],
+  "isPartOf": {
+    "@type": "Blog",
+    "@id": "https://ipe.rest/journal/#blog",
+    "name": "ipe() journal",
+    "url": "https://ipe.rest/journal/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "ipe()", "item": "https://ipe.rest/" },
+    { "@type": "ListItem", "position": 2, "name": "journal", "item": "https://ipe.rest/journal/" },
+    { "@type": "ListItem", "position": 3, "name": "The shared code we copy in and check" }
+  ]
+}
+</script>
+<link rel="stylesheet" href="/journal/journal.css?v=10">
+<meta name="ipe:copy-review" content="iris">
+<meta name="ipe:copy-review-date" content="2026-12-22">
+</head>
+<body>
+<a class="skip" href="#main"><span lang="en">Skip to content</span><span lang="ko">본문으로 건너뛰기</span></a>
+<header class="topbar">
+  <a class="logo ltr" href="/" aria-label="ipe() home">ipe()</a>
+  <div class="top-right">
+    <nav aria-label="Primary"><a class="opt" href="/">home</a><a href="/journal/" aria-current="page">journal</a></nav>
+    <div class="langswitch" role="group" aria-label="Language / 언어">
+      <button type="button" data-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang="ko" aria-pressed="false">KO</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<article class="wrap">
+  <header class="post-head">
+    <p class="eyebrow"><i></i><span>journal · <time datetime="2026-12-22">2026-12-22</time></span></p>
+    <h1 lang="en">The shared code we <em>copy in and check</em></h1>
+    <h1 lang="ko"><em>들여와서 확인하는</em> 공용 코드</h1>
+  </header>
+
+  <div class="prose" lang="en">
+    <p class="lead">Not every line of code behind ipe.rest was written for ipe.rest. Some of it comes from a shared kit of small web helpers: the language menu at the top of each page, the script that shows times in your own time zone, helpers for search metadata. The site doesn’t fetch that kit when it builds. It keeps a copy, and it checks the copy every time.</p>
+    <p>The copy lives in one folder of the site’s repository, vendor/ipe_web_kit. It holds 22 files: Python modules used by the build, two stylesheets and four scripts for the browser, and two small data files. The kit uses only Python’s standard library, so nothing else has to be installed for the copy to run.</p>
+    <h2>One tag, written down</h2>
+    <p>A copy is always taken from a release tag of the kit, a name in the form vX.Y.Z. The install tool refuses anything else: a branch name or a bare commit hash is turned away with a message that only tags are accepted. When it copies a tag, it replaces the whole folder instead of merging into it, and leaves a one-line stamp in a file called KIT_VERSION: the tag, then the full 40-character commit it points to. When we wrote this, the stamp began with v0.7.3.</p>
+    <p>The first copy was v0.1.0. The commit that added it notes that the site’s output stayed byte for byte the same; only the place where the code lived had changed. The copy has been updated several times since, and each update is one more commit that changes the stamp.</p>
+    <h2>A fingerprint for every file</h2>
+    <p>Next to the stamp sits MANIFEST.sha256, a list with one line per file: a SHA-256 fingerprint and the file’s name. It has 22 lines, one for each file in the copy. The tool writes it at the moment of copying, from the files exactly as the tag holds them.</p>
+    <p>The same folder carries a check, vendor.py verify. It reads the list and compares it with what is actually there. A file that is listed but gone is reported as missing. A file that is there but not listed is reported as added. A file whose fingerprint no longer matches is reported as modified. It also reads the kit’s own version number and reports a mismatch if it disagrees with the tag in the stamp. If any line comes back, the check fails.</p>
+    <p>It needs no network and no access to the kit’s own repository, only the files already in the folder. A test in the site’s suite runs it, and the full check that runs before each journal entry goes up includes that suite. This entry went through it too.</p>
+    <h2>Change the kit, not the copy</h2>
+    <p>The note at the top of the tool says it plainly: the copy is not edited. To change something, it is fixed in the kit, the kit gets a new tag, and the copy is installed again from that tag. An update reports which files were added, removed or changed between the two tags, and it works in either direction, so going back to an older tag is the same step as going forward.</p>
+    <p>The same note says why the copy is committed at all. Fetching the kit from its own repository during a build would need an access token. A committed copy, checked against its own list, needs nothing.</p>
+    <h2>Copies in both directions</h2>
+    <p>Two browser scripts show that a copy can point either way. The language script, ipe-lang.js, starts in the kit. The site serves it from /shared/ipe-lang.js, and a test requires that file to match the kit’s byte for byte. Its address carries a version taken from its own fingerprint. When we wrote this, the home page loaded it as ipe-lang.js?v=1-9c968e03, and 9c968e03 is how its SHA-256 begins in the manifest. If one byte changes, so does the address.</p>
+    <p>The time script, ipe-localtime.js, runs the other way. Its original lives in the site’s own shared folder, and the kit carries the copy. A test checks that the two are identical and that both match a recorded fingerprint. A change starts in the site’s file, goes into a new kit tag, and then comes back in through an update.</p>
+    <p>None of this shows on the page. The menu and the times look the same whichever folder they came from. What changed is that each shared file now has a tag, a commit and a fingerprint, and a test that notices when any of them drifts. More from the studio is in <a href="https://ipe.rest/journal/">the journal</a>.</p>
+  </div>
+
+  <div class="prose" lang="ko">
+    <p class="lead">ipe.rest 를 움직이는 코드가 모두 ipe.rest 를 위해 쓰인 것은 아닙니다. 일부는 작은 웹 도구를 모은 공용 킷에서 옵니다. 페이지마다 위에 있는 언어 메뉴, 시각을 보는 사람의 시간대로 바꿔 주는 스크립트, 검색용 메타데이터를 돕는 함수가 그렇습니다. 사이트는 빌드할 때 이 킷을 받아 오지 않습니다. 복사본을 두고, 매번 그 복사본을 확인합니다.</p>
+    <p>복사본은 사이트 저장소의 폴더 하나, vendor/ipe_web_kit 에 있습니다. 파일은 22개입니다. 빌드가 쓰는 Python 모듈, 브라우저용 스타일시트 두 개와 스크립트 네 개, 작은 데이터 파일 두 개입니다. 킷은 Python 표준 라이브러리만 쓰기 때문에, 복사본을 돌리려고 따로 설치할 것이 없습니다.</p>
+    <h2>태그 하나, 적어 둔 채로</h2>
+    <p>복사본은 언제나 킷의 릴리스 태그, 곧 vX.Y.Z 꼴의 이름에서 받습니다. 설치 도구는 다른 것은 받지 않습니다. 브랜치 이름이나 커밋 해시만 주면 태그만 받는다는 말과 함께 거절합니다. 태그를 복사할 때는 폴더에 덧붙이지 않고 폴더 전체를 바꾸며, KIT_VERSION 이라는 파일에 한 줄 표식을 남깁니다. 태그, 그리고 그 태그가 가리키는 40자짜리 커밋 전체입니다. 이 글을 쓸 때 표식은 v0.7.3 으로 시작했습니다.</p>
+    <p>첫 복사본은 v0.1.0 이었습니다. 그것을 더한 커밋에는 사이트 출력이 바이트 하나까지 그대로라고 적혀 있습니다. 바뀐 것은 코드가 사는 자리뿐이었습니다. 그 뒤로 복사본은 여러 번 새로 받았고, 그때마다 표식을 바꾸는 커밋이 하나씩 늘었습니다.</p>
+    <h2>파일마다 지문 하나</h2>
+    <p>표식 옆에는 MANIFEST.sha256 이 있습니다. 파일마다 한 줄씩, SHA-256 지문과 파일 이름을 적은 목록입니다. 줄은 22개, 복사본의 파일 하나에 한 줄입니다. 도구는 복사하는 순간에, 태그에 든 그대로의 파일에서 이 목록을 씁니다.</p>
+    <p>같은 폴더에는 확인 도구 vendor.py verify 도 있습니다. 목록을 읽고 실제로 있는 파일과 견줍니다. 목록에는 있는데 사라진 파일은 빠짐으로, 있는데 목록에 없는 파일은 더해짐으로, 지문이 더는 맞지 않는 파일은 고쳐짐으로 알립니다. 킷 자체의 버전 번호도 읽어서, 표식의 태그와 다르면 어긋남을 알립니다. 한 줄이라도 나오면 확인은 실패합니다.</p>
+    <p>네트워크도, 킷 저장소에 들어갈 권한도 필요 없습니다. 폴더에 이미 있는 파일만 봅니다. 사이트의 시험 하나가 이것을 돌리고, 저널 글이 올라가기 전마다 도는 전체 점검이 그 시험들을 포함합니다. 이 글도 그 점검을 거쳤습니다.</p>
+    <h2>복사본이 아니라 킷을 고친다</h2>
+    <p>도구 맨 위의 메모는 이것을 분명히 적어 둡니다. 복사본은 고치지 않는다고요. 바꿀 것이 있으면 킷에서 고치고, 킷에 새 태그를 달고, 그 태그로 복사본을 다시 설치합니다. 새로 받을 때는 두 태그 사이에 더해지고 빠지고 바뀐 파일을 알려 주고, 어느 방향으로도 됩니다. 그래서 예전 태그로 돌아가는 것도 앞으로 가는 것과 같은 한 걸음입니다.</p>
+    <p>같은 메모에는 복사본을 커밋해 두는 까닭도 적혀 있습니다. 빌드할 때 킷 저장소에서 킷을 받아 오려면 접근 토큰이 듭니다. 자기 목록과 대조하는 커밋된 복사본에는 아무것도 들지 않습니다.</p>
+    <h2>양쪽으로 가는 복사</h2>
+    <p>브라우저 스크립트 두 개를 보면 복사가 어느 쪽으로도 갈 수 있다는 것이 보입니다. 언어 스크립트 ipe-lang.js 는 킷에서 시작합니다. 사이트는 이것을 /shared/ipe-lang.js 에서 내보내고, 시험 하나가 이 파일이 킷의 파일과 바이트 하나까지 같기를 요구합니다. 주소에는 자기 지문에서 딴 버전이 붙습니다. 이 글을 쓸 때 홈은 이것을 ipe-lang.js?v=1-9c968e03 으로 불러왔고, 9c968e03 은 목록에 적힌 그 파일의 SHA-256 첫머리입니다. 바이트 하나가 바뀌면 주소도 바뀝니다.</p>
+    <p>시각 스크립트 ipe-localtime.js 는 반대로 갑니다. 원본은 사이트의 shared 폴더에 있고, 킷이 사본을 지닙니다. 시험 하나가 둘이 똑같은지, 둘 다 적어 둔 지문과 맞는지 봅니다. 바꿀 때는 사이트의 파일에서 시작해 킷의 새 태그로 들어가고, 새로 받기를 거쳐 다시 들어옵니다.</p>
+    <p>이 가운데 페이지에 보이는 것은 없습니다. 메뉴와 시각은 어느 폴더에서 왔든 똑같이 보입니다. 달라진 것은 공용 파일마다 이제 태그와 커밋과 지문이 있고, 그중 하나라도 어긋나면 알아차리는 시험이 있다는 점입니다. 스튜디오의 다른 이야기는 <a href="https://ipe.rest/journal/">저널</a>에 있습니다.</p>
+  </div>
+
+  <a class="back" href="/journal/"><span lang="en">← all entries</span><span lang="ko">← 전체 글</span></a>
+</article>
+</main>
+
+<footer>
+  <p class="sig ltr">ipe<span>()</span></p>
+  <div class="foot">
+    <p class="ltr">© 2026 ipe() · idle</p>
+    <nav aria-label="Footer">
+      <a class="ltr" href="/">ipe.rest</a>
+      <a href="/journal/">journal</a>
+      <a href="/about/"><span lang="en">about</span><span lang="ko">소개</span></a>
+      <a href="/contact/"><span lang="en">contact</span><span lang="ko">문의</span></a>
+      <a href="/privacy/"><span lang="en">privacy</span><span lang="ko">개인정보처리방침</span></a>
+      <a href="/en/terms/" hreflang="en"><span lang="en">terms</span><span lang="ko">이용약관 (영문)</span></a>
+    </nav>
+  </div>
+</footer>
+<script src="/journal/journal.js?v=8" defer></script>
+</body>
+</html>

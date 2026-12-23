@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What a language switch carries along — ipe() journal</title>
+<meta name="ipe:title-en" content="What a language switch carries along — ipe() journal">
+<meta name="ipe:title-ko" content="언어를 바꿀 때 함께 가는 것 — ipe() 저널">
+<meta name="description" content="Change the language on ipe.rest and the address keeps its tail: the part after ? comes along, and so does the #section you were on.">
+<meta name="ipe:excerpt-en" content="Pick another language on ipe.rest and you land on the same spot in the new language. The part of the address after the page itself now comes along on the move.">
+<meta name="ipe:excerpt-ko" content="ipe.rest 에서 다른 언어를 고르면 새 언어의 같은 자리에 내립니다. 페이지 주소 뒤에 붙은 부분이 이제 함께 옮겨 갑니다.">
+<meta name="ipe:published-at" content="2026-12-23T16:25+09:00">
+<meta name="ipe:category" content="studio">
+<meta name="ipe:original" content="en">
+<meta name="ipe:description-ko" content="ipe.rest 에서 언어를 바꾸면 주소 꼬리가 남습니다. 물음표 뒤의 부분도, 보고 있던 #섹션도 새 주소로 함께 갑니다.">
+<meta name="ipe:abstract-ko" content="ipe.rest 의 언어 메뉴와, 언어 없는 주소에서 언어를 골라 보내 주는 ipe-lang.js 는 이동할 주소에 지금 주소의 ?쿼리와 #조각을 이어 붙입니다. 쿼리는 그대로 덧붙이고, 조각은 지금 주소의 것을 먼저, 없으면 선택지 주소의 것을 씁니다. 이 규칙은 2026년 11월 19일 공용 웹 킷 v0.7.3 과 함께 들어왔고, 메뉴의 한 줄과 withTail 함수 두 곳에 적혀 있습니다.">
+<meta name="author" content="ipe()">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="theme-color" content="#fbfcfe">
+<link rel="canonical" href="https://ipe.rest/journal/2026-12-23-what-a-language-switch-carries-along/">
+<link rel="manifest" href="/manifest.webmanifest?v=23">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png?v=23">
+<link rel="apple-touch-icon" href="/icon-180.png?v=23">
+<link rel="preload" href="/fonts/inter-400.woff2?v=23" as="font" type="font/woff2" crossorigin>
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="ipe()">
+<meta property="og:title" content="What a language switch carries along">
+<meta property="og:description" content="Change the language on ipe.rest and the address keeps its tail: the part after ? comes along, and so does the #section you were on.">
+<meta property="og:url" content="https://ipe.rest/journal/2026-12-23-what-a-language-switch-carries-along/">
+<meta property="og:image" content="https://ipe.rest/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="article:published_time" content="2026-12-23">
+<meta property="article:modified_time" content="2026-12-23">
+<meta property="article:section" content="studio">
+<meta property="article:author" content="ipe()">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="What a language switch carries along">
+<meta name="twitter:description" content="Change the language on ipe.rest and the address keeps its tail: the part after ? comes along, and so does the #section you were on.">
+<meta name="twitter:image" content="https://ipe.rest/og-image.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "@id": "https://ipe.rest/journal/2026-12-23-what-a-language-switch-carries-along/#article",
+  "headline": "What a language switch carries along",
+  "alternativeHeadline": "언어를 바꿀 때 함께 가는 것",
+  "description": "Change the language on ipe.rest and the address keeps its tail: the part after ? comes along, and so does the #section you were on.",
+  "abstract": "The language menu on ipe.rest, and the ipe-lang.js script that picks a language at addresses without one, add the current address’s ?query and #fragment to the address they move to. The query is appended as it is; the fragment comes from the current address first, otherwise from the option’s own address. The rule arrived on 19 November 2026 with version v0.7.3 of the shared web kit and is written in two places: one line in the menu and a function named withTail.",
+  "datePublished": "2026-12-23",
+  "dateModified": "2026-12-23",
+  "image": {
+    "@type": "ImageObject",
+    "url": "https://ipe.rest/og-image.png",
+    "width": 1200,
+    "height": 630
+  },
+  "thumbnailUrl": "https://ipe.rest/og-image.png",
+  "url": "https://ipe.rest/journal/2026-12-23-what-a-language-switch-carries-along/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://ipe.rest/journal/2026-12-23-what-a-language-switch-carries-along/"
+  },
+  "articleSection": "studio",
+  "keywords": "ipe(), journal, language menu, language switch, query string, URL fragment, withTail",
+  "isAccessibleForFree": true,
+  "author": {
+    "@type": "Organization",
+    "@id": "https://ipe.rest/#organization",
+    "name": "ipe()",
+    "url": "https://ipe.rest/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://ipe.rest/#organization",
+    "name": "ipe()",
+    "url": "https://ipe.rest/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://ipe.rest/icon-512.png"
+    }
+  },
+  "about": [
+    {
+      "@type": "Organization",
+      "@id": "https://ipe.rest/#organization",
+      "name": "ipe()",
+      "alternateName": [
+        "ipe",
+        "idle process",
+        "아이프"
+      ],
+      "url": "https://ipe.rest/"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Address tail on a language move",
+      "description": "The rule ipe.rest uses when it moves a visitor to another language: the current address’s query is appended to the new address, and the current fragment is kept, or else the fragment of the new address itself."
+    }
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "name": "ipe() journal",
+      "url": "https://ipe.rest/journal/"
+    },
+    {
+      "@type": "WebPage",
+      "name": "ipe() sitemap",
+      "url": "https://ipe.rest/sitemap.xml"
+    }
+  ],
+  "isPartOf": {
+    "@type": "Blog",
+    "@id": "https://ipe.rest/journal/#blog",
+    "name": "ipe() journal",
+    "url": "https://ipe.rest/journal/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "ipe()", "item": "https://ipe.rest/" },
+    { "@type": "ListItem", "position": 2, "name": "journal", "item": "https://ipe.rest/journal/" },
+    { "@type": "ListItem", "position": 3, "name": "What a language switch carries along" }
+  ]
+}
+</script>
+<link rel="stylesheet" href="/journal/journal.css?v=10">
+<meta name="ipe:copy-review" content="iris">
+<meta name="ipe:copy-review-date" content="2026-12-23">
+</head>
+<body>
+<a class="skip" href="#main"><span lang="en">Skip to content</span><span lang="ko">본문으로 건너뛰기</span></a>
+<header class="topbar">
+  <a class="logo ltr" href="/" aria-label="ipe() home">ipe()</a>
+  <div class="top-right">
+    <nav aria-label="Primary"><a class="opt" href="/">home</a><a href="/journal/" aria-current="page">journal</a></nav>
+    <div class="langswitch" role="group" aria-label="Language / 언어">
+      <button type="button" data-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang="ko" aria-pressed="false">KO</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<article class="wrap">
+  <header class="post-head">
+    <p class="eyebrow"><i></i><span>journal · <time datetime="2026-12-23">2026-12-23</time></span></p>
+    <h1 lang="en">What a language switch <em>carries along</em></h1>
+    <h1 lang="ko">언어를 바꿀 때 <em>함께 가는 것</em></h1>
+  </header>
+
+  <div class="prose" lang="en">
+    <p class="lead">Say you are reading the English home page, scrolled down to the journal section, and the address ends in /en/#journal. You open the language menu at the top and pick 日本語. You land on /ja/#journal, at the same section, now titled ジャーナル. This entry is about that last part of the address, and how it makes it across.</p>
+    <p>An address can carry two things after the page itself. A question mark starts the query, a set of values that a link may add. A hash mark starts the fragment, which names a place on the page, such as a section. Both sit at the end, and both used to fall off whenever the site changed your language.</p>
+    <h2>Two ways the language changes</h2>
+    <p>The first is the menu. Picking a language saves the choice in your browser under the name ipe_lang and moves you to that language’s version of the page. If the browser refuses to save it, the move still happens.</p>
+    <p>The second is the front door. A few addresses carry no language at all, among them the root of the site, /about/, /contact/ and the journal’s chooser pages. On these, a small script called ipe-lang.js picks one for you, your saved choice first, then your browser’s language list, then English, and sends you on. Search crawlers are left where they are.</p>
+    <h2>What used to fall off</h2>
+    <p>Until 19 November 2026, both moves went to the bare address of the chosen language and nothing more. The menu’s move was a single step: go to the option’s address. The front door did the same. A link to ipe.rest/#things, the section of the home page that lists the things we make, would bring you to the top of /en/ or /ko/, and you would have to scroll down to find it yourself.</p>
+    <h2>The tail, in two parts</h2>
+    <p>That day we brought in version v0.7.3 of our shared web kit, and the commit that brought it in says what it changes: the language switch keeps the query and the fragment on a language move. The two are handled separately.</p>
+    <p>The query is appended as it is. If the new address has no question mark yet, it gets one; if it already has one, the query joins with an ampersand. Nothing in it is read, dropped or reordered.</p>
+    <p>For the fragment, the address you are on comes first. If it has one, that is the one kept. If it has none and the option’s own address carries a fragment, that one is used instead. Today the options point at plain pages, such as /ko/, so in practice the fragment comes from where you were.</p>
+    <p>So ipe.rest/#things now becomes /ko/#things or /en/#things. The front door has no section by that name; each language home does.</p>
+    <h2>One rule, written twice</h2>
+    <p>The menu does not depend on the script. Its behaviour is written into the menu itself, as one short line, when each page is built. The front door’s move lives in ipe-lang.js, in a function named withTail. So the same rule exists in two places. A comment beside the menu’s code says it follows the same rule as withTail and that a test compares the two.</p>
+    <p>The change went out as one commit. It brought in the new kit, built every page again so each menu carries the new line, gave the script a new version in its address, and moved the service worker’s cache name to v91.</p>
+    <p>None of this shows as a feature. You pick a language, and you stay where you were. More from the studio is in <a href="https://ipe.rest/journal/">the journal</a>.</p>
+  </div>
+
+  <div class="prose" lang="ko">
+    <p class="lead">영어 홈페이지를 읽다가 저널 섹션까지 내려왔다고 해 봅시다. 주소는 /en/#journal 로 끝납니다. 위쪽 언어 메뉴를 열고 日本語 를 고릅니다. 그러면 /ja/#journal, 같은 섹션에 내립니다. 제목은 이제 ジャーナル 입니다. 이 글은 주소의 그 끝부분, 그리고 그것이 어떻게 건너가는지에 대한 이야기입니다.</p>
+    <p>주소는 페이지 뒤에 두 가지를 더 지닐 수 있습니다. 물음표 뒤는 쿼리로, 링크가 덧붙이는 값들입니다. 해시 기호 뒤는 조각으로, 섹션처럼 페이지 안의 한 자리를 가리킵니다. 둘 다 주소 끝에 붙고, 둘 다 예전에는 사이트가 언어를 바꿀 때마다 떨어져 나갔습니다.</p>
+    <h2>언어가 바뀌는 두 가지 길</h2>
+    <p>첫째는 메뉴입니다. 언어를 고르면 그 선택을 브라우저에 ipe_lang 이라는 이름으로 저장하고, 그 언어로 된 같은 페이지로 옮겨 갑니다. 브라우저가 저장을 거절해도 이동은 그대로 일어납니다.</p>
+    <p>둘째는 현관입니다. 언어가 아예 없는 주소가 몇 있습니다. 사이트 맨 앞, /about/, /contact/, 저널의 언어 고르는 페이지들이 그렇습니다. 이런 주소에서는 ipe-lang.js 라는 작은 스크립트가 대신 골라 보내 줍니다. 저장해 둔 선택이 먼저, 그다음 브라우저의 언어 목록, 그것도 없으면 영어입니다. 검색 크롤러는 그 자리에 둡니다.</p>
+    <h2>예전에 떨어져 나가던 것</h2>
+    <p>2026년 11월 19일까지 두 이동은 모두 고른 언어의 맨 주소로만 갔습니다. 메뉴의 이동은 한 단계뿐이었습니다. 선택지의 주소로 간다. 현관도 같았습니다. 홈페이지에서 우리가 만드는 것들을 모은 섹션을 가리키는 ipe.rest/#things 링크를 따라오면 /en/ 이나 /ko/ 의 맨 위에 내렸고, 그 섹션은 직접 스크롤해 찾아야 했습니다.</p>
+    <h2>꼬리, 두 부분으로</h2>
+    <p>그날 우리는 공용 웹 킷 v0.7.3 을 들여왔고, 그것을 들여온 커밋에 무엇이 바뀌는지가 적혀 있습니다. 언어를 옮길 때 언어 전환이 쿼리와 조각을 지킨다는 것입니다. 둘은 따로 다룹니다.</p>
+    <p>쿼리는 그대로 덧붙입니다. 새 주소에 물음표가 아직 없으면 하나를 붙이고, 이미 있으면 앰퍼샌드로 잇습니다. 쿼리 안의 내용은 읽지도, 빼지도, 순서를 바꾸지도 않습니다.</p>
+    <p>조각은 지금 있는 주소가 먼저입니다. 거기에 조각이 있으면 그것을 지킵니다. 없는데 선택지 자신의 주소에 조각이 있으면 그것을 씁니다. 지금 선택지들은 /ko/ 처럼 조각 없는 페이지를 가리키므로, 실제로는 조각이 원래 있던 자리에서 옵니다.</p>
+    <p>그래서 이제 ipe.rest/#things 는 /ko/#things 나 /en/#things 가 됩니다. 현관에는 그런 이름의 섹션이 없지만, 언어별 홈에는 저마다 있습니다.</p>
+    <h2>규칙 하나, 두 번 적힌</h2>
+    <p>메뉴는 스크립트에 기대지 않습니다. 메뉴가 할 일은 페이지마다 빌드할 때 메뉴 안에 짧은 한 줄로 적힙니다. 현관의 이동은 ipe-lang.js 의 withTail 이라는 함수에 있습니다. 그러니 같은 규칙이 두 곳에 있습니다. 메뉴 코드 옆의 주석은 이것이 withTail 과 같은 규칙이고, 시험이 둘을 대조한다고 적어 둡니다.</p>
+    <p>이 변경은 커밋 하나로 나갔습니다. 새 킷을 들여오고, 메뉴마다 새 줄이 들어가도록 모든 페이지를 다시 빌드하고, 스크립트 주소에 새 버전을 달고, 서비스 워커의 캐시 이름을 v91 로 올렸습니다.</p>
+    <p>이 가운데 기능처럼 드러나는 것은 없습니다. 언어를 고르면, 있던 자리에 그대로 있을 뿐입니다. 스튜디오의 다른 이야기는 <a href="https://ipe.rest/journal/">저널</a>에 있습니다.</p>
+  </div>
+
+  <a class="back" href="/journal/"><span lang="en">← all entries</span><span lang="ko">← 전체 글</span></a>
+</article>
+</main>
+
+<footer>
+  <p class="sig ltr">ipe<span>()</span></p>
+  <div class="foot">
+    <p class="ltr">© 2026 ipe() · idle</p>
+    <nav aria-label="Footer">
+      <a class="ltr" href="/">ipe.rest</a>
+      <a href="/journal/">journal</a>
+      <a href="/about/"><span lang="en">about</span><span lang="ko">소개</span></a>
+      <a href="/contact/"><span lang="en">contact</span><span lang="ko">문의</span></a>
+      <a href="/privacy/"><span lang="en">privacy</span><span lang="ko">개인정보처리방침</span></a>
+      <a href="/en/terms/" hreflang="en"><span lang="en">terms</span><span lang="ko">이용약관 (영문)</span></a>
+    </nav>
+  </div>
+</footer>
+<script src="/journal/journal.js?v=8" defer></script>
+</body>
+</html>

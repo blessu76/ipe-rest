@@ -6,7 +6,15 @@
     <atom:link href="https://ipe.rest/journal/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Notes from ipe(): music, design and how a small studio works. Written in English and Korean.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 12:45:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 16:25:00 +0900</lastBuildDate>
+    <item>
+      <title>What a language switch carries along</title>
+      <link>https://ipe.rest/journal/en/2026-12-23-what-a-language-switch-carries-along/</link>
+      <guid isPermaLink="true">https://ipe.rest/journal/en/2026-12-23-what-a-language-switch-carries-along/</guid>
+      <pubDate>Wed, 23 Dec 2026 16:25:00 +0900</pubDate>
+      <category>studio</category>
+      <description>Change the language on ipe.rest and the address keeps its tail: the part after ? comes along, and so does the #section you were on.</description>
+    </item>
     <item>
       <title>The shared code we copy in and check</title>
       <link>https://ipe.rest/journal/en/2026-12-22-the-shared-code-we-copy-in-and-check/</link>

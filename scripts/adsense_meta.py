@@ -18,9 +18,12 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-CLIENT_RE = re.compile(r"ca-pub-\d{16}")  # matched with fullmatch: exact, no trailing newline or extra text
+# [0-9] (not \d): \d can match non-ASCII digits, which would ship a wrong publisher id
+CLIENT_RE = re.compile(r"ca-pub-[0-9]{16}")  # matched with fullmatch: exact, no trailing newline or extra text
 META = '<meta name="google-adsense-account" content="%s">'
 HEAD_END = "</head>"
+# any existing ownership meta (whatever its content), to catch a stale/different id already in the page
+EXISTING_RE = re.compile(r'<meta\s+name="google-adsense-account"\s+content="([^"]*)"')
 
 
 def load_client(path):
@@ -45,12 +48,20 @@ def load_client(path):
 
 
 def inject(html, client):
-    """Return html with exactly one publisher meta before </head>. Already present -> unchanged."""
+    """Return html with exactly one publisher meta before </head>.
+
+    No-op when client is empty. If a tag with the same id is already present, returns unchanged.
+    If a tag with a *different* id is present, raises — silently mixing two publisher ids would be
+    hard to notice and wrong to ship.
+    """
     if client == "":
         return html
     tag = META % client
     if tag in html:
         return html
+    existing = EXISTING_RE.search(html)
+    if existing:
+        raise ValueError("page already has a google-adsense-account meta with a different id: %r" % existing.group(1))
     i = html.rfind(HEAD_END)
     if i < 0:
         raise ValueError("no </head> to insert the AdSense meta tag before")

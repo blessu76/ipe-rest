@@ -81,11 +81,12 @@ POST_KEYS = ("title", "description", "abstract", "excerpt", "h1_html", "body")
 I18N_DIR = ("scripts", "journal_i18n")
 
 
-# Other ipe sites linked from page text: the language folders each serves (checked 2026-11-01 against their repos).
-# A link carries the page's language: that folder when the site has it, the bare root for English where English is the
-# site root, otherwise `?lang=xx` on the root (every ipe site reads it).
+# Other ipe sites linked from page text: the language folders each actually serves (idle checked 2026-12-24 against
+# its repo). A link carries the page's language: that folder when the site has it, the bare root (no query) when it
+# doesn't — idle's own chooser page handles those languages there. idle serves en ko ja es pt fr de id zh ru ar hi
+# as folders; it has no folder for zh-Hant, th, vi or tr.
 SIBLING_LANG_PATHS = {
-    "idle.ipe.rest": {K.legacy_code(l) for l in PAGE_LANGS},
+    "idle.ipe.rest": {"en", "ko", "ja", "es", "pt", "fr", "de", "id", "zh", "ru", "ar", "hi"},
 }
 SIBLING_A_RE = re.compile(r'(<a\b[^>]*\bhref=")https://(%s)/?(")' % "|".join(re.escape(h) for h in SIBLING_LANG_PATHS))
 
@@ -94,9 +95,7 @@ def sibling_url(host, lang):
     folder = K.legacy_code(lang)
     if folder in SIBLING_LANG_PATHS[host]:
         return "https://%s/%s/" % (host, folder)
-    if lang == "en":
-        return "https://%s/" % host
-    return "https://%s/?lang=%s" % (host, lang)
+    return "https://%s/" % host
 
 
 def localize_sibling_links(page, lang):

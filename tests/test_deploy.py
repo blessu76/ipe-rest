@@ -13,7 +13,8 @@ BUILD = ROOT / "scripts" / "build_site.sh"
 ADSENSE_META = ROOT / "scripts" / "adsense_meta.py"
 ADSENSE_JSON = ROOT / "scripts" / "adsense.json"
 KEY_FILE = re.compile(r"^[0-9a-f]{32,}\.txt$")
-ADSENSE_TAG = re.compile(r'<meta name="google-adsense-account" content="ca-pub-\d{16}">')
+CLIENT_RE = re.compile(r"ca-pub-[0-9]{16}")  # fullmatch 대상 — adsense_meta.py 와 같은 규칙
+ADSENSE_TAG = re.compile(r'<meta name="google-adsense-account" content="ca-pub-[0-9]{16}">')
 
 # a minimal but realistic page head, close to what the site ships
 PAGE = "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>x</title>\n</head>\n<body>hi</body>\n</html>\n"
@@ -111,9 +112,13 @@ class AdSenseMeta(unittest.TestCase):
         cfg.write_text(value, encoding="utf-8")
         return cfg
 
-    def test_repo_config_is_empty_and_valid(self):
+    def test_repo_config_is_empty_or_valid(self):
         data = json.loads(ADSENSE_JSON.read_text(encoding="utf-8"))
-        self.assertEqual(data, {"client": ""}, "신청 때 ID 를 채우기 전까지는 빈 값이어야 한다(빌드 결과가 지금과 같아야 함)")
+        self.assertEqual(set(data), {"client"}, "adsense.json 은 client 키 하나만 가져야 한다")
+        client = data["client"]
+        # 발급 전에는 빈 값, 발급 뒤에는 ca-pub-<16 digits> — 그 둘만 허용(오타로 배포되는 일 방지)
+        self.assertTrue(client == "" or CLIENT_RE.fullmatch(client),
+                        "client 는 빈 값이거나 ca-pub-<16 digits> 여야 한다: %r" % client)
 
     def test_build_script_invokes_the_injector_with_the_one_config(self):
         sh = BUILD.read_text(encoding="utf-8")
@@ -162,11 +167,35 @@ class AdSenseMeta(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             site = self._site(tmp, names=("index.html",))
             p = site / "index.html"
-            p.write_text(PAGE.replace("</head>", ADSENSE_TAG.pattern.replace("\\d{16}", "9" * 16) + "\n</head>"), encoding="utf-8")
+            tag = '<meta name="google-adsense-account" content="ca-pub-' + "9" * 16 + '">'
+            p.write_text(PAGE.replace("</head>", tag + "\n</head>"), encoding="utf-8")
             cfg = self._config(tmp, json.dumps({"client": "ca-pub-" + "9" * 16}))
             r = run_adsense(site, cfg)
             self.assertEqual(r.returncode, 0, r.stderr)
             self.assertEqual(len(ADSENSE_TAG.findall(p.read_text(encoding="utf-8"))), 1)
+
+    def test_conflicting_existing_meta_fails(self):
+        """이미 다른 게시자 ID 가 박혀 있으면 조용히 덮거나 두 개를 남기지 않고 멈춘다."""
+        with tempfile.TemporaryDirectory() as tmp:
+            site = self._site(tmp, names=("index.html",))
+            p = site / "index.html"
+            p.write_text(PAGE.replace("</head>", '<meta name="google-adsense-account" content="ca-pub-' + "1" * 16 + '">\n</head>'), encoding="utf-8")
+            cfg = self._config(tmp, json.dumps({"client": "ca-pub-" + "2" * 16}))
+            r = run_adsense(site, cfg)
+            self.assertNotEqual(r.returncode, 0, "다른 ID 가 있으면 실패해야 함")
+            text = p.read_text(encoding="utf-8")
+            self.assertEqual(len(re.findall(r'name="google-adsense-account"', text)), 1, "파일은 손대지 않아야 함")
+            self.assertIn("ca-pub-" + "1" * 16, text)
+
+    def test_non_ascii_digits_are_rejected(self):
+        """\\d 는 유니코드 숫자를 받으므로 [0-9] 로 막는다 — 아랍어-인도 숫자 16자리도 실패해야 한다."""
+        arabic = "".join(chr(0x0660 + i % 10) for i in range(16))
+        with tempfile.TemporaryDirectory() as tmp:
+            site = self._site(tmp, names=("index.html",))
+            cfg = self._config(tmp, json.dumps({"client": "ca-pub-" + arabic}))
+            r = run_adsense(site, cfg)
+            self.assertNotEqual(r.returncode, 0, "비-ASCII 숫자는 실패해야 함")
+            self.assertFalse(ADSENSE_TAG.search((site / "index.html").read_text(encoding="utf-8")))
 
     def test_bad_client_format_fails(self):
         for bad in ("pub-0000000000000000", "ca-pub-123", "ca-pub-12345678901234567", "ca-pub-00000000000000xz",
@@ -191,13 +220,21 @@ class AdSenseMeta(unittest.TestCase):
                     self.assertFalse(ADSENSE_TAG.search((site / "index.html").read_text(encoding="utf-8")))
 
     @unittest.skipUnless(shutil.which("rsync"), "rsync 가 PATH 에 없다")
-    def test_real_build_with_empty_config_adds_no_tag(self):
+    def test_real_build_follows_the_repo_config(self):
+        """실제 build_site.sh 를 레포 설정값으로 돌린다 — 빈 값이면 태그 0개, 유효 ID면 HTML 마다 1개."""
+        client = json.loads(ADSENSE_JSON.read_text(encoding="utf-8"))["client"]
+        expected = 0 if client == "" else 1
         with tempfile.TemporaryDirectory() as tmp:
             out = Path(tmp) / "site"
             subprocess.run([str(BUILD), str(out)], check=True, capture_output=True)
             pages = list(out.rglob("*.html"))
             self.assertTrue(pages)
-            self.assertFalse(any(ADSENSE_TAG.search(p.read_text(encoding="utf-8")) for p in pages))
+            for p in pages:
+                text = p.read_text(encoding="utf-8")
+                self.assertEqual(len(ADSENSE_TAG.findall(text)), expected,
+                                 "%s: 설정 client=%r → 태그 %d개 기대" % (p, client, expected))
+                if expected == 1:
+                    self.assertIn('content="%s">\n</head>' % client, text)
 
 
 if __name__ == "__main__":

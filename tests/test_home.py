@@ -136,7 +136,22 @@ class HomePages(unittest.TestCase):
             self.assertIn("localStorage.setItem('ipe_lang', q)", page(lang))
 
     def test_links_to_other_ipe_sites_carry_the_language(self):
-        want = {"idle.ipe.rest": {l: "https://idle.ipe.rest/%s/" % J.K.legacy_code(l) for l in LANGS}}
+        # idle.ipe.rest serves these folders; languages without one get the bare root, no query (see
+        # journal_i18n.SIBLING_LANG_PATHS, idle checked 2026-12-24). Written out here rather than calling the code.
+        want = {"idle.ipe.rest": {
+            "en": "https://idle.ipe.rest/en/",
+            "ko": "https://idle.ipe.rest/ko/",
+            "ja": "https://idle.ipe.rest/ja/",
+            "zh-Hant": "https://idle.ipe.rest/",
+            "es": "https://idle.ipe.rest/es/",
+            "pt-BR": "https://idle.ipe.rest/pt/",
+            "fr": "https://idle.ipe.rest/fr/",
+            "de": "https://idle.ipe.rest/de/",
+            "id": "https://idle.ipe.rest/id/",
+            "th": "https://idle.ipe.rest/",
+            "vi": "https://idle.ipe.rest/",
+            "tr": "https://idle.ipe.rest/",
+        }}
         for lang in LANGS:
             src = page(lang)
             for host, urls in want.items():

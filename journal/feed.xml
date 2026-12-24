@@ -6,7 +6,15 @@
     <atom:link href="https://ipe.rest/journal/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Notes from ipe(): music, design and how a small studio works. Written in English and Korean.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 16:25:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 17:30:00 +0900</lastBuildDate>
+    <item>
+      <title>Named once, pointed to everywhere</title>
+      <link>https://ipe.rest/journal/en/2026-12-24-named-once-pointed-to-everywhere/</link>
+      <guid isPermaLink="true">https://ipe.rest/journal/en/2026-12-24-named-once-pointed-to-everywhere/</guid>
+      <pubDate>Thu, 24 Dec 2026 17:30:00 +0900</pubDate>
+      <category>studio</category>
+      <description>Hidden data on ipe.rest describes the studio once, on the home pages. Other pages point to it by one identifier, and a test checks.</description>
+    </item>
     <item>
       <title>What a language switch carries along</title>
       <link>https://ipe.rest/journal/en/2026-12-23-what-a-language-switch-carries-along/</link>

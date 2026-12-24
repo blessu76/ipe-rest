@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Named once, pointed to everywhere — ipe() journal</title>
+<meta name="ipe:title-en" content="Named once, pointed to everywhere — ipe() journal">
+<meta name="ipe:title-ko" content="한 번 적고 어디서나 가리키는 이름 — ipe() 저널">
+<meta name="description" content="Hidden data on ipe.rest describes the studio once, on the home pages. Other pages point to it by one identifier, and a test checks.">
+<meta name="ipe:excerpt-en" content="Every page carries a few lines for machines that say who made it. The answer is always the same label, defined once and checked by a test.">
+<meta name="ipe:excerpt-ko" content="페이지마다 누가 만들었는지 기계에게 알려 주는 몇 줄이 있습니다. 답은 언제나 같은 이름표이고, 한 번 정의되며, 시험이 확인합니다.">
+<meta name="ipe:published-at" content="2026-12-24T17:30+09:00">
+<meta name="ipe:category" content="studio">
+<meta name="ipe:original" content="en">
+<meta name="ipe:description-ko" content="ipe.rest 의 숨은 데이터는 홈에서 스튜디오를 한 번 자세히 설명합니다. 다른 페이지는 식별자 하나로 그것을 가리키고, 시험이 이를 확인합니다.">
+<meta name="ipe:abstract-ko" content="ipe.rest 의 구조화 데이터(JSON-LD)는 홈 페이지들에서 https://ipe.rest/#organization 이라는 식별자로 스튜디오를 자세히 설명하고, 저널 글과 언어별 사이트 설명은 그 식별자로 스튜디오를 가리킵니다. 스튜디오의 식별자는 2026년 10월 22일에, 그것을 가리키는 언어별 사이트 식별자는 하루 뒤에 들어왔고, test_jsonld.py 가 모든 참조가 정의된 대상을 가리키는지, ipe() 조직이 모두 같은 식별자를 쓰는지, 저널 페이지마다 글 노드와 빵부스러기 경로가 있는지 확인합니다.">
+<meta name="author" content="ipe()">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="theme-color" content="#fbfcfe">
+<link rel="canonical" href="https://ipe.rest/journal/2026-12-24-named-once-pointed-to-everywhere/">
+<link rel="manifest" href="/manifest.webmanifest?v=23">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png?v=23">
+<link rel="apple-touch-icon" href="/icon-180.png?v=23">
+<link rel="preload" href="/fonts/inter-400.woff2?v=23" as="font" type="font/woff2" crossorigin>
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="ipe()">
+<meta property="og:title" content="Named once, pointed to everywhere">
+<meta property="og:description" content="Hidden data on ipe.rest describes the studio once, on the home pages. Other pages point to it by one identifier, and a test checks.">
+<meta property="og:url" content="https://ipe.rest/journal/2026-12-24-named-once-pointed-to-everywhere/">
+<meta property="og:image" content="https://ipe.rest/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="article:published_time" content="2026-12-24">
+<meta property="article:modified_time" content="2026-12-24">
+<meta property="article:section" content="studio">
+<meta property="article:author" content="ipe()">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Named once, pointed to everywhere">
+<meta name="twitter:description" content="Hidden data on ipe.rest describes the studio once, on the home pages. Other pages point to it by one identifier, and a test checks.">
+<meta name="twitter:image" content="https://ipe.rest/og-image.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "@id": "https://ipe.rest/journal/2026-12-24-named-once-pointed-to-everywhere/#article",
+  "headline": "Named once, pointed to everywhere",
+  "alternativeHeadline": "한 번 적고 어디서나 가리키는 이름",
+  "description": "Hidden data on ipe.rest describes the studio once, on the home pages. Other pages point to it by one identifier, and a test checks.",
+  "abstract": "The structured data (JSON-LD) on ipe.rest describes the studio in full on the home pages under the identifier https://ipe.rest/#organization, and journal entries and per-language site descriptions refer to the studio by that identifier. The studio’s identifier arrived on 22 October 2026 and the per-language site identifiers that point to it a day later, and test_jsonld.py checks that every reference resolves, that every ipe() organization uses the one identifier, and that every journal page has an article node and a breadcrumb trail.",
+  "datePublished": "2026-12-24",
+  "dateModified": "2026-12-24",
+  "image": {
+    "@type": "ImageObject",
+    "url": "https://ipe.rest/og-image.png",
+    "width": 1200,
+    "height": 630
+  },
+  "thumbnailUrl": "https://ipe.rest/og-image.png",
+  "url": "https://ipe.rest/journal/2026-12-24-named-once-pointed-to-everywhere/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://ipe.rest/journal/2026-12-24-named-once-pointed-to-everywhere/"
+  },
+  "articleSection": "studio",
+  "keywords": "ipe(), journal, structured data, JSON-LD, @id, organization identifier, breadcrumb",
+  "isAccessibleForFree": true,
+  "author": {
+    "@type": "Organization",
+    "@id": "https://ipe.rest/#organization",
+    "name": "ipe()",
+    "url": "https://ipe.rest/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://ipe.rest/#organization",
+    "name": "ipe()",
+    "url": "https://ipe.rest/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://ipe.rest/icon-512.png"
+    }
+  },
+  "about": [
+    {
+      "@type": "Organization",
+      "@id": "https://ipe.rest/#organization",
+      "name": "ipe()",
+      "alternateName": [
+        "ipe",
+        "idle process",
+        "아이프"
+      ],
+      "url": "https://ipe.rest/"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Organization identifier",
+      "description": "The JSON-LD identifier https://ipe.rest/#organization, under which ipe.rest describes the studio on its home pages and to which its other pages refer."
+    }
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "name": "ipe() journal",
+      "url": "https://ipe.rest/journal/"
+    },
+    {
+      "@type": "WebPage",
+      "name": "ipe() sitemap",
+      "url": "https://ipe.rest/sitemap.xml"
+    }
+  ],
+  "isPartOf": {
+    "@type": "Blog",
+    "@id": "https://ipe.rest/journal/#blog",
+    "name": "ipe() journal",
+    "url": "https://ipe.rest/journal/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "ipe()", "item": "https://ipe.rest/" },
+    { "@type": "ListItem", "position": 2, "name": "journal", "item": "https://ipe.rest/journal/" },
+    { "@type": "ListItem", "position": 3, "name": "Named once, pointed to everywhere" }
+  ]
+}
+</script>
+<link rel="stylesheet" href="/journal/journal.css?v=10">
+<meta name="ipe:copy-review" content="iris">
+<meta name="ipe:copy-review-date" content="2026-12-24">
+</head>
+<body>
+<a class="skip" href="#main"><span lang="en">Skip to content</span><span lang="ko">본문으로 건너뛰기</span></a>
+<header class="topbar">
+  <a class="logo ltr" href="/" aria-label="ipe() home">ipe()</a>
+  <div class="top-right">
+    <nav aria-label="Primary"><a class="opt" href="/">home</a><a href="/journal/" aria-current="page">journal</a></nav>
+    <div class="langswitch" role="group" aria-label="Language / 언어">
+      <button type="button" data-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang="ko" aria-pressed="false">KO</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<article class="wrap">
+  <header class="post-head">
+    <p class="eyebrow"><i></i><span>journal · <time datetime="2026-12-24">2026-12-24</time></span></p>
+    <h1 lang="en">Named once, <em>pointed to everywhere</em></h1>
+    <h1 lang="ko">한 번 적고 <em>어디서나 가리키는</em> 이름</h1>
+  </header>
+
+  <div class="prose" lang="en">
+    <p class="lead">Every page on ipe.rest carries a few lines that no visitor sees. They sit in the page’s head as structured data, written in a format called JSON-LD for search engines and other programs, and they say what the page is and who made it. Wherever the answer to “who made it” appears, it is the same short address: https://ipe.rest/#organization.</p>
+    <h2>Described in full on the home page</h2>
+    <p>The studio’s full description is in the home page’s structured data. It gives the name ipe() and the other names it goes by, a one-line slogan, Seoul as the place it started, a logo, and links to its accounts on YouTube, Instagram and four other services. The home page exists once for each language, plus once at an address with no language in it, and all 17 copies carry that description under the same identifier.</p>
+    <p>The identifier looks like a web address and starts like one, but the part after # names a thing, not a spot on a page. It works as a label: wherever another block repeats it, it means this studio.</p>
+    <h2>Pointed to everywhere else</h2>
+    <p>Other pages mention the studio briefly. A journal entry names ipe() as its author and as its publisher, and each time it gives only the identifier, the name and the site’s address; the publisher also adds the logo. Each home page also describes the site in its language, with an identifier of its own, such as https://ipe.rest/de/#website for German, and for the publisher it gives the studio’s identifier and nothing else. The about and contact pages say which site they belong to in the same way, with just the identifier of that language’s site.</p>
+    <p>Joined by these identifiers, the blocks describe one studio and the site it publishes in each language, instead of hundreds of separate mentions of a name. Before 23 October 2026, the site’s description named its publisher as an organization called ipe() with no identifier at all. A commit that day gave the sites their identifiers and made the other blocks point to them and to the studio’s identifier, which had been added the day before. When we counted, before this entry was added, 790 pages carried the studio’s identifier.</p>
+    <h2>What a test holds steady</h2>
+    <p>A test file in the site’s repository, test_jsonld.py, reads the structured data of every page. It fails if a block isn’t valid JSON, if any identifier points outside ipe.rest, or if the identifier of the studio or of the main site is defined nowhere. It also fails if an organization named ipe() uses any identifier other than the studio’s, if a site’s description has an identifier that doesn’t end in #website, or if a reference made of an identifier alone points to something no page defines.</p>
+    <p>Journal pages get two more checks. Every entry page must hold exactly one description of the article, identified with #article, with its headline, description, dates, language, address, author, publisher and image. And every journal page needs one breadcrumb trail that starts at the home page and ends at the page itself. For an entry, the trail is home, journal, entry, and its last step names the page without linking to it.</p>
+    <h2>Editions that know each other</h2>
+    <p>Each language edition of an entry has its own article identifier. For an entry like this one, written in English first, the English edition lists the other eleven as its translations, and each of them points back to the English edition as the original. The German page and the English page live at different addresses; the structured data says they are the same piece of writing.</p>
+    <p>None of this shows on the page. The text, the menu and the dates look the same with or without it. What it adds is a way for a program to tell, from any single page, which site and which studio the page belongs to, and that it is the same studio named on every other page. More from the studio is in <a href="https://ipe.rest/journal/">the journal</a>.</p>
+  </div>
+
+  <div class="prose" lang="ko">
+    <p class="lead">ipe.rest 의 페이지마다 방문자 눈에는 보이지 않는 몇 줄이 있습니다. 페이지 머리에 든 구조화 데이터로, 검색엔진과 다른 프로그램을 위해 JSON-LD 라는 형식으로 적으며, 이 페이지가 무엇이고 누가 만들었는지를 말합니다. 「누가 만들었나」의 답이 나오는 곳이면 어디서나, 답은 같은 짧은 주소 https://ipe.rest/#organization 입니다.</p>
+    <h2>홈에서는 빠짐없이</h2>
+    <p>스튜디오에 대한 전체 설명은 홈의 구조화 데이터에 있습니다. ipe() 라는 이름과 달리 불리는 이름들, 한 줄 슬로건, 시작한 곳인 서울, 로고, 그리고 YouTube·Instagram 과 다른 네 서비스의 계정 링크가 들어 있습니다. 홈은 언어마다 하나씩, 그리고 주소에 언어가 없는 것이 하나 더 있습니다. 17개 모두 같은 식별자 아래 이 설명을 싣습니다.</p>
+    <p>식별자는 웹 주소처럼 생겼고 웹 주소처럼 시작하지만, # 뒤는 페이지 안의 한 자리가 아니라 대상 하나를 가리킵니다. 이름표처럼 쓰입니다. 다른 블록이 이것을 되풀이하면, 그것은 이 스튜디오를 뜻합니다.</p>
+    <h2>다른 곳에서는 가리키기만</h2>
+    <p>다른 페이지들은 스튜디오를 짧게 말합니다. 저널 글은 ipe() 를 지은이로, 또 펴낸이로 적는데, 그때마다 식별자와 이름과 사이트 주소만 적고, 펴낸이 쪽에만 로고가 더 붙습니다. 홈마다 그 언어의 사이트도 설명하는데, 독일어라면 https://ipe.rest/de/#website 처럼 사이트의 식별자를 따로 두고, 펴낸이 칸에는 스튜디오의 식별자 하나만 적습니다. 소개와 문의 페이지도 같은 방식으로, 그 언어 사이트의 식별자 하나로 어느 사이트에 속하는지 말합니다.</p>
+    <p>이 식별자들로 이어 놓으면, 블록들은 같은 이름이 수백 번 따로 나오는 것이 아니라 한 스튜디오와 그 스튜디오가 언어마다 펴내는 사이트를 설명합니다. 2026년 10월 23일 전에는 사이트 설명이 펴낸이를 식별자 없이 ipe() 라는 조직으로만 적었습니다. 그날 커밋 하나가 사이트들에 식별자를 주고, 다른 블록이 그 식별자들과 하루 전에 들어온 스튜디오의 식별자를 가리키게 바꿨습니다. 이 글을 더하기 전에 세어 보니, 스튜디오의 식별자를 담은 페이지는 790개였습니다.</p>
+    <h2>시험이 붙잡아 두는 것</h2>
+    <p>사이트 저장소의 시험 파일 test_jsonld.py 는 모든 페이지의 구조화 데이터를 읽습니다. 블록이 올바른 JSON 이 아니거나, 식별자 하나라도 ipe.rest 바깥을 가리키거나, 스튜디오나 대표 사이트의 식별자가 어디에도 정의되어 있지 않으면 실패합니다. ipe() 라는 이름의 조직이 스튜디오의 것이 아닌 식별자를 쓰거나, 사이트 설명의 식별자가 #website 로 끝나지 않거나, 식별자만으로 된 참조가 어느 페이지에도 정의되지 않은 대상을 가리켜도 실패합니다.</p>
+    <p>저널 페이지에는 확인이 둘 더 붙습니다. 글 페이지마다 #article 로 식별되는 글 설명이 정확히 하나 있어야 하고, 거기에 제목, 설명, 날짜, 언어, 주소, 지은이, 펴낸이, 이미지가 들어 있어야 합니다. 그리고 저널 페이지마다 홈에서 시작해 그 페이지 자신에서 끝나는 빵부스러기 경로가 하나 있어야 합니다. 글이라면 홈, 저널, 글 순서이고, 마지막 칸은 링크 없이 페이지 이름만 적습니다.</p>
+    <h2>서로를 아는 언어판</h2>
+    <p>글의 언어판마다 글 식별자가 따로 있습니다. 이 글처럼 영어로 먼저 쓴 글이라면, 영어판은 나머지 열한 판을 자기 번역으로 적고, 그 열한 판은 저마다 영어판을 원본으로 가리킵니다. 독일어 페이지와 영어 페이지는 주소가 다르지만, 구조화 데이터는 둘이 같은 글이라고 말합니다.</p>
+    <p>이 가운데 페이지에 보이는 것은 없습니다. 글과 메뉴와 날짜는 이것이 있든 없든 똑같이 보입니다. 더해지는 것은, 프로그램이 어느 한 페이지만 보고도 그 페이지가 어느 사이트, 어느 스튜디오의 것인지, 그리고 그 스튜디오가 다른 모든 페이지에 적힌 바로 그 스튜디오인지 알 수 있다는 점입니다. 스튜디오의 다른 이야기는 <a href="https://ipe.rest/journal/">저널</a>에 있습니다.</p>
+  </div>
+
+  <a class="back" href="/journal/"><span lang="en">← all entries</span><span lang="ko">← 전체 글</span></a>
+</article>
+</main>
+
+<footer>
+  <p class="sig ltr">ipe<span>()</span></p>
+  <div class="foot">
+    <p class="ltr">© 2026 ipe() · idle</p>
+    <nav aria-label="Footer">
+      <a class="ltr" href="/">ipe.rest</a>
+      <a href="/journal/">journal</a>
+      <a href="/about/"><span lang="en">about</span><span lang="ko">소개</span></a>
+      <a href="/contact/"><span lang="en">contact</span><span lang="ko">문의</span></a>
+      <a href="/privacy/"><span lang="en">privacy</span><span lang="ko">개인정보처리방침</span></a>
+      <a href="/en/terms/" hreflang="en"><span lang="en">terms</span><span lang="ko">이용약관 (영문)</span></a>
+    </nav>
+  </div>
+</footer>
+<script src="/journal/journal.js?v=8" defer></script>
+</body>
+</html>

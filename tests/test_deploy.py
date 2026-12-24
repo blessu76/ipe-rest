@@ -15,6 +15,7 @@ ADSENSE_JSON = ROOT / "scripts" / "adsense.json"
 KEY_FILE = re.compile(r"^[0-9a-f]{32,}\.txt$")
 CLIENT_RE = re.compile(r"ca-pub-[0-9]{16}")  # fullmatch 대상 — adsense_meta.py 와 같은 규칙
 ADSENSE_TAG = re.compile(r'<meta name="google-adsense-account" content="ca-pub-[0-9]{16}">')
+ACCOUNT_NAME = "google-adsense-account"  # 문자열 자체 — 빈 값일 때는 어떤 표기의 흔적도 없어야 한다
 
 # a minimal but realistic page head, close to what the site ships
 PAGE = "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>x</title>\n</head>\n<body>hi</body>\n</html>\n"
@@ -136,7 +137,10 @@ class AdSenseMeta(unittest.TestCase):
             self.assertEqual(r.returncode, 0, r.stderr)
             for p, b in before.items():
                 self.assertEqual(p.read_bytes(), b, "빈 값인데 결과물이 바뀌었다: " + str(p))
-            self.assertFalse(any(ADSENSE_TAG.search(p.read_text(encoding="utf-8")) for p in site.rglob("*.html")))
+            for p in site.rglob("*.html"):
+                text = p.read_text(encoding="utf-8")
+                self.assertNotIn(ACCOUNT_NAME, text, "빈 값인데 계정 문자열이 남았다: " + str(p))
+                self.assertFalse(ADSENSE_TAG.search(text))
 
     def test_fake_client_inserts_exactly_one_in_every_html(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -187,6 +191,90 @@ class AdSenseMeta(unittest.TestCase):
             self.assertEqual(len(re.findall(r'name="google-adsense-account"', text)), 1, "파일은 손대지 않아야 함")
             self.assertIn("ca-pub-" + "1" * 16, text)
 
+    def test_other_id_in_reversed_attribute_order_fails(self):
+        """content 가 name 앞에 오는 등 속성 순서가 달라도 다른 ID 면 멈춘다."""
+        with tempfile.TemporaryDirectory() as tmp:
+            site = self._site(tmp, names=("index.html",))
+            p = site / "index.html"
+            tag = '<meta content="ca-pub-' + "1" * 16 + '" name="google-adsense-account">'
+            p.write_text(PAGE.replace("</head>", tag + "\n</head>"), encoding="utf-8")
+            before = p.read_text(encoding="utf-8")
+            cfg = self._config(tmp, json.dumps({"client": "ca-pub-" + "2" * 16}))
+            r = run_adsense(site, cfg)
+            self.assertNotEqual(r.returncode, 0, "속성 순서만 다른 다른 ID 도 실패해야 함")
+            self.assertEqual(p.read_text(encoding="utf-8"), before, "파일은 손대지 않아야 함")
+
+    def test_single_quoted_tags_are_recognized(self):
+        """작은따옴표로 쓴 태그도 찾는다 — 같은 ID 면 그대로 두고, 다른 ID 면 멈춘다."""
+        with tempfile.TemporaryDirectory() as tmp:
+            site = self._site(tmp, names=("index.html",))
+            p = site / "index.html"
+            tag = "<meta name='google-adsense-account' content='ca-pub-" + "9" * 16 + "'>"
+            p.write_text(PAGE.replace("</head>", tag + "\n</head>"), encoding="utf-8")
+            before = p.read_text(encoding="utf-8")
+            cfg = self._config(tmp, json.dumps({"client": "ca-pub-" + "9" * 16}))
+            r = run_adsense(site, cfg)
+            self.assertEqual(r.returncode, 0, r.stderr)
+            self.assertEqual(p.read_text(encoding="utf-8"), before, "같은 ID 면 바이트 그대로")
+            self.assertEqual(p.read_text(encoding="utf-8").count(ACCOUNT_NAME), 1, "중복이 생기면 안 됨")
+        with tempfile.TemporaryDirectory() as tmp:
+            site = self._site(tmp, names=("index.html",))
+            p = site / "index.html"
+            tag = "<meta name='google-adsense-account' content='ca-pub-" + "1" * 16 + "'>"
+            p.write_text(PAGE.replace("</head>", tag + "\n</head>"), encoding="utf-8")
+            cfg = self._config(tmp, json.dumps({"client": "ca-pub-" + "9" * 16}))
+            r = run_adsense(site, cfg)
+            self.assertNotEqual(r.returncode, 0, "작은따옴표의 다른 ID 면 실패해야 함")
+
+    def test_same_id_plus_other_id_fails(self):
+        """설정과 같은 ID 가 있어도 다른 ID 태그가 하나 더 있으면 멈춘다."""
+        with tempfile.TemporaryDirectory() as tmp:
+            site = self._site(tmp, names=("index.html",))
+            p = site / "index.html"
+            tags = ('<meta name="google-adsense-account" content="ca-pub-' + "9" * 16 + '">\n'
+                    '<meta name="google-adsense-account" content="ca-pub-' + "1" * 16 + '">\n')
+            p.write_text(PAGE.replace("</head>", tags + "</head>"), encoding="utf-8")
+            before = p.read_text(encoding="utf-8")
+            cfg = self._config(tmp, json.dumps({"client": "ca-pub-" + "9" * 16}))
+            r = run_adsense(site, cfg)
+            self.assertNotEqual(r.returncode, 0, "같은 ID + 다른 ID 는 실패해야 함")
+            self.assertEqual(p.read_text(encoding="utf-8"), before, "파일은 손대지 않아야 함")
+
+    def test_same_id_twice_fails(self):
+        """같은 ID 라도 태그가 두 개면 멈춘다 — 통과는 정확히 한 개일 때뿐이다."""
+        with tempfile.TemporaryDirectory() as tmp:
+            site = self._site(tmp, names=("index.html",))
+            p = site / "index.html"
+            tag = '<meta name="google-adsense-account" content="ca-pub-' + "9" * 16 + '">'
+            p.write_text(PAGE.replace("</head>", tag + "\n" + tag + "\n</head>"), encoding="utf-8")
+            before = p.read_text(encoding="utf-8")
+            cfg = self._config(tmp, json.dumps({"client": "ca-pub-" + "9" * 16}))
+            r = run_adsense(site, cfg)
+            self.assertNotEqual(r.returncode, 0, "같은 ID 두 개도 실패해야 함")
+            self.assertEqual(p.read_text(encoding="utf-8"), before, "파일은 손대지 않아야 함")
+
+    def test_self_closing_tags_are_recognized(self):
+        """`/>` 로 닫은 태그도 찾는다 — 같은 ID 면 그대로 두고, 다른 ID 면 멈춘다."""
+        with tempfile.TemporaryDirectory() as tmp:
+            site = self._site(tmp, names=("index.html",))
+            p = site / "index.html"
+            tag = '<meta name="google-adsense-account" content="ca-pub-' + "9" * 16 + '"/>'
+            p.write_text(PAGE.replace("</head>", tag + "\n</head>"), encoding="utf-8")
+            before = p.read_text(encoding="utf-8")
+            cfg = self._config(tmp, json.dumps({"client": "ca-pub-" + "9" * 16}))
+            r = run_adsense(site, cfg)
+            self.assertEqual(r.returncode, 0, r.stderr)
+            self.assertEqual(p.read_text(encoding="utf-8"), before, "같은 ID 면 바이트 그대로")
+            self.assertEqual(p.read_text(encoding="utf-8").count(ACCOUNT_NAME), 1, "중복이 생기면 안 됨")
+        with tempfile.TemporaryDirectory() as tmp:
+            site = self._site(tmp, names=("index.html",))
+            p = site / "index.html"
+            tag = '<meta name="google-adsense-account" content="ca-pub-' + "1" * 16 + '" />'
+            p.write_text(PAGE.replace("</head>", tag + "\n</head>"), encoding="utf-8")
+            cfg = self._config(tmp, json.dumps({"client": "ca-pub-" + "9" * 16}))
+            r = run_adsense(site, cfg)
+            self.assertNotEqual(r.returncode, 0, "`/>` 표기의 다른 ID 면 실패해야 함")
+
     def test_non_ascii_digits_are_rejected(self):
         """\\d 는 유니코드 숫자를 받으므로 [0-9] 로 막는다 — 아랍어-인도 숫자 16자리도 실패해야 한다."""
         arabic = "".join(chr(0x0660 + i % 10) for i in range(16))
@@ -221,7 +309,7 @@ class AdSenseMeta(unittest.TestCase):
 
     @unittest.skipUnless(shutil.which("rsync"), "rsync 가 PATH 에 없다")
     def test_real_build_follows_the_repo_config(self):
-        """실제 build_site.sh 를 레포 설정값으로 돌린다 — 빈 값이면 태그 0개, 유효 ID면 HTML 마다 1개."""
+        """실제 build_site.sh 를 레포 설정값으로 돌린다 — 빈 값이면 계정 문자열 자체가 0번, 유효 ID면 HTML 마다 1개."""
         client = json.loads(ADSENSE_JSON.read_text(encoding="utf-8"))["client"]
         expected = 0 if client == "" else 1
         with tempfile.TemporaryDirectory() as tmp:
@@ -233,6 +321,8 @@ class AdSenseMeta(unittest.TestCase):
                 text = p.read_text(encoding="utf-8")
                 self.assertEqual(len(ADSENSE_TAG.findall(text)), expected,
                                  "%s: 설정 client=%r → 태그 %d개 기대" % (p, client, expected))
+                if expected == 0:
+                    self.assertNotIn(ACCOUNT_NAME, text, "%s: 빈 값이면 google-adsense-account 문자열이 아예 없어야 함" % p)
                 if expected == 1:
                     self.assertIn('content="%s">\n</head>' % client, text)
 

@@ -83,8 +83,8 @@ I18N_DIR = ("scripts", "journal_i18n")
 
 # Other ipe sites linked from page text: the language folders each actually serves (idle checked 2026-12-24 against
 # its repo). A link carries the page's language: that folder when the site has it, the bare root (no query) when it
-# doesn't — idle's own chooser page handles those languages there. idle serves en ko ja es pt fr de id zh ru ar hi
-# as folders; it has no folder for zh-Hant, th, vi or tr.
+# doesn't — idle has no th, vi, tr or zh-Hant folder, so those languages are linked to its root. idle serves
+# en ko ja es pt fr de id zh ru ar hi as folders.
 SIBLING_LANG_PATHS = {
     "idle.ipe.rest": {"en", "ko", "ja", "es", "pt", "fr", "de", "id", "zh", "ru", "ar", "hi"},
 }

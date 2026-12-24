@@ -6,7 +6,8 @@ written, so the built site stays byte-for-byte identical. Any misconfiguration �
 broken JSON, a missing key, or a client that is not `ca-pub-` + 16 digits — is a hard error: the
 build must stop rather than ship a site with a wrong or half-applied publisher id.
 
-The tag is added once, just before </head>, and only when it is not already present. No ad script
+The tag is added once, just before </head>, and only when it is not already present; a tag already in
+the page is recognized whatever its attribute order, quote style or self-closing form. No ad script
 (adsbygoogle.js) is ever inserted; only the ownership meta tag the AdSense review asks for.
 
 Usage: python3 scripts/adsense_meta.py <site-dir> [--config scripts/adsense.json]
@@ -22,8 +23,10 @@ ROOT = Path(__file__).resolve().parent.parent
 CLIENT_RE = re.compile(r"ca-pub-[0-9]{16}")  # matched with fullmatch: exact, no trailing newline or extra text
 META = '<meta name="google-adsense-account" content="%s">'
 HEAD_END = "</head>"
-# any existing ownership meta (whatever its content), to catch a stale/different id already in the page
-EXISTING_RE = re.compile(r'<meta\s+name="google-adsense-account"\s+content="([^"]*)"')
+# a meta tag however written, and its attributes: attribute order, quote style and the self-closing
+# `/>` form all come out the same, so every google-adsense-account tag is found
+META_ANY_RE = re.compile(r"<meta\b[^>]*>")
+ATTR_RE = re.compile(r"([a-zA-Z-]+)\s*=\s*(\"[^\"]*\"|'[^']*')")
 
 
 def load_client(path):
@@ -47,25 +50,41 @@ def load_client(path):
     return client
 
 
+def existing_clients(html):
+    """The content value of every google-adsense-account meta in html, in document order.
+
+    Attribute order, quote style and the self-closing `/>` form do not matter — an ownership tag
+    written any of those ways must still be found. A tag with no content attribute is listed as
+    an empty string, so it never silently passes.
+    """
+    out = []
+    for m in META_ANY_RE.finditer(html):
+        attrs = {name: val[1:-1] for name, val in ATTR_RE.findall(m.group(0))}
+        if attrs.get("name") == "google-adsense-account":
+            out.append(attrs.get("content", ""))
+    return out
+
+
 def inject(html, client):
     """Return html with exactly one publisher meta before </head>.
 
-    No-op when client is empty. If a tag with the same id is already present, returns unchanged.
-    If a tag with a *different* id is present, raises — silently mixing two publisher ids would be
-    hard to notice and wrong to ship.
+    No-op when client is empty. A tag already in the page is found whatever its attribute order,
+    quote style or self-closing form: exactly one carrying the configured id passes through
+    unchanged; anything else — a different id, no content, more than one tag — raises, because
+    silently mixing or duplicating publisher ids would be hard to notice and wrong to ship.
     """
     if client == "":
         return html
-    tag = META % client
-    if tag in html:
+    found = existing_clients(html)
+    if not found:
+        i = html.rfind(HEAD_END)
+        if i < 0:
+            raise ValueError("no </head> to insert the AdSense meta tag before")
+        return html[:i] + (META % client) + "\n" + html[i:]
+    if found == [client]:
         return html
-    existing = EXISTING_RE.search(html)
-    if existing:
-        raise ValueError("page already has a google-adsense-account meta with a different id: %r" % existing.group(1))
-    i = html.rfind(HEAD_END)
-    if i < 0:
-        raise ValueError("no </head> to insert the AdSense meta tag before")
-    return html[:i] + tag + "\n" + html[i:]
+    raise ValueError("page has %d google-adsense-account meta tag(s) %r; expected exactly %r"
+                     % (len(found), found, client))
 
 
 def main(argv=None):

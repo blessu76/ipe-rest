@@ -590,7 +590,7 @@ def chooser_title(title):
 CHOOSER_DESC_SHORT = {
     "ipe() (short for idle process) is a small": "ipe() is a small AI-native studio making quiet lo-fi music for developers.",
     "Notes from ipe(), a small AI-native studio": "Notes from ipe(), a small AI-native studio in Seoul, about the music, the name, and what we build.",
-    "Privacy policy for ipe.rest: Google Analyt": "Privacy policy for ipe.rest: analytics, language preference, email you send us, and your rights. No ads.",
+    "Privacy policy for ipe.rest: Google Analyt": "Privacy policy for ipe.rest: analytics, language preference, email you send us, and your rights.",
     "A series for the ride home after a late ni": "A series for the ride home after a late night, and its first single, \u201cstill compiling.\u201d",
     "How ipe() makes its music: with AI (Suno),": "How ipe() makes its music: with AI (Suno), openly. Lyrics are an AI draft a person revises and reviews.",
     "Why ipe() writes its quietest lines as cod": "Why ipe() writes its quietest lines as code comments: they do not run and they are not headlines.",

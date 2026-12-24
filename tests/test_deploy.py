@@ -1,6 +1,8 @@
+import json
 import re
 import shutil
 import subprocess
+import sys
 import tempfile
 import unittest
 from pathlib import Path
@@ -8,7 +10,19 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 WORKFLOW = (ROOT / ".github" / "workflows" / "deploy.yml").read_text(encoding="utf-8")
 BUILD = ROOT / "scripts" / "build_site.sh"
+ADSENSE_META = ROOT / "scripts" / "adsense_meta.py"
+ADSENSE_JSON = ROOT / "scripts" / "adsense.json"
 KEY_FILE = re.compile(r"^[0-9a-f]{32,}\.txt$")
+ADSENSE_TAG = re.compile(r'<meta name="google-adsense-account" content="ca-pub-\d{16}">')
+
+# a minimal but realistic page head, close to what the site ships
+PAGE = "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>x</title>\n</head>\n<body>hi</body>\n</html>\n"
+
+
+def run_adsense(site, config):
+    """Run scripts/adsense_meta.py with python3 and a given config; return the CompletedProcess."""
+    return subprocess.run([sys.executable, str(ADSENSE_META), str(site), "--config", str(config)],
+                          capture_output=True, text=True)
 
 MUST_HAVE = ["CNAME", ".nojekyll", "robots.txt", "ads.txt", "sitemap.xml", "llms.txt", "sw.js", "manifest.webmanifest",
              "index.html", "og-image.png", "fonts/inter-400.woff2", "go/redirects.json",
@@ -79,6 +93,111 @@ class DeployWorkflow(unittest.TestCase):
             if pat.search(p.read_text(encoding="utf-8", errors="ignore")):
                 bad.append(str(rel))
         self.assertEqual(bad, [])
+
+
+class AdSenseMeta(unittest.TestCase):
+    """The publisher meta tag is injected at build time from scripts/adsense.json — never into the sources."""
+
+    def _site(self, tmp, names=("index.html", "en/index.html", "journal/en/x/index.html")):
+        site = Path(tmp) / "site"
+        for rel in names:
+            p = site / rel
+            p.parent.mkdir(parents=True, exist_ok=True)
+            p.write_text(PAGE, encoding="utf-8")
+        return site
+
+    def _config(self, tmp, value):
+        cfg = Path(tmp) / "adsense.json"
+        cfg.write_text(value, encoding="utf-8")
+        return cfg
+
+    def test_repo_config_is_empty_and_valid(self):
+        data = json.loads(ADSENSE_JSON.read_text(encoding="utf-8"))
+        self.assertEqual(data, {"client": ""}, "신청 때 ID 를 채우기 전까지는 빈 값이어야 한다(빌드 결과가 지금과 같아야 함)")
+
+    def test_build_script_invokes_the_injector_with_the_one_config(self):
+        sh = BUILD.read_text(encoding="utf-8")
+        self.assertIn("scripts/adsense_meta.py", sh)
+        self.assertIn("--config scripts/adsense.json", sh)
+        # no ad script is ever added at build time
+        self.assertNotIn("adsbygoogle", sh)
+
+    def test_empty_client_inserts_nothing_and_keeps_bytes(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            site = self._site(tmp)
+            before = {p: p.read_bytes() for p in site.rglob("*.html")}
+            cfg = self._config(tmp, json.dumps({"client": ""}))
+            r = run_adsense(site, cfg)
+            self.assertEqual(r.returncode, 0, r.stderr)
+            for p, b in before.items():
+                self.assertEqual(p.read_bytes(), b, "빈 값인데 결과물이 바뀌었다: " + str(p))
+            self.assertFalse(any(ADSENSE_TAG.search(p.read_text(encoding="utf-8")) for p in site.rglob("*.html")))
+
+    def test_fake_client_inserts_exactly_one_in_every_html(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            site = self._site(tmp)
+            cfg = self._config(tmp, json.dumps({"client": "ca-pub-0000000000000000"}))
+            r = run_adsense(site, cfg)
+            self.assertEqual(r.returncode, 0, r.stderr)
+            pages = list(site.rglob("*.html"))
+            self.assertTrue(pages)
+            for p in pages:
+                text = p.read_text(encoding="utf-8")
+                self.assertEqual(len(ADSENSE_TAG.findall(text)), 1, "HTML 마다 정확히 1개여야: " + str(p))
+                self.assertIn('<meta name="google-adsense-account" content="ca-pub-0000000000000000">\n</head>', text)
+
+    def test_running_twice_does_not_duplicate(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            site = self._site(tmp)
+            cfg = self._config(tmp, json.dumps({"client": "ca-pub-1234567890123456"}))
+            run_adsense(site, cfg)
+            after_first = {p: p.read_text(encoding="utf-8") for p in site.rglob("*.html")}
+            r2 = run_adsense(site, cfg)
+            self.assertEqual(r2.returncode, 0, r2.stderr)
+            for p, text in after_first.items():
+                self.assertEqual(p.read_text(encoding="utf-8"), text, "두 번 돌리면 안 바뀌어야: " + str(p))
+                self.assertEqual(len(ADSENSE_TAG.findall(text)), 1)
+
+    def test_existing_meta_is_not_duplicated(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            site = self._site(tmp, names=("index.html",))
+            p = site / "index.html"
+            p.write_text(PAGE.replace("</head>", ADSENSE_TAG.pattern.replace("\\d{16}", "9" * 16) + "\n</head>"), encoding="utf-8")
+            cfg = self._config(tmp, json.dumps({"client": "ca-pub-" + "9" * 16}))
+            r = run_adsense(site, cfg)
+            self.assertEqual(r.returncode, 0, r.stderr)
+            self.assertEqual(len(ADSENSE_TAG.findall(p.read_text(encoding="utf-8"))), 1)
+
+    def test_bad_client_format_fails(self):
+        for bad in ("pub-0000000000000000", "ca-pub-123", "ca-pub-12345678901234567", "ca-pub-00000000000000xz",
+                    "ca-pub-0000000000000000 extra", "ca-pub-0000000000000000\n"):
+            with self.subTest(bad=bad), tempfile.TemporaryDirectory() as tmp:
+                site = self._site(tmp, names=("index.html",))
+                cfg = self._config(tmp, json.dumps({"client": bad}))
+                r = run_adsense(site, cfg)
+                self.assertNotEqual(r.returncode, 0, "형식이 틀리면 실패해야 함: " + bad)
+                self.assertFalse(ADSENSE_TAG.search((site / "index.html").read_text(encoding="utf-8")))
+
+    def test_missing_or_broken_config_fails_loudly(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            site = self._site(tmp, names=("index.html",))
+            missing = Path(tmp) / "nope.json"
+            self.assertNotEqual(run_adsense(site, missing).returncode, 0)
+            for broken in ("{not json", '{"client": }', "[]", '{"other": 1}', '{"client": 123}'):
+                with self.subTest(broken=broken):
+                    cfg = self._config(tmp, broken)
+                    r = run_adsense(site, cfg)
+                    self.assertNotEqual(r.returncode, 0, "조용히 넘어가면 안 됨: " + broken)
+                    self.assertFalse(ADSENSE_TAG.search((site / "index.html").read_text(encoding="utf-8")))
+
+    @unittest.skipUnless(shutil.which("rsync"), "rsync 가 PATH 에 없다")
+    def test_real_build_with_empty_config_adds_no_tag(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp) / "site"
+            subprocess.run([str(BUILD), str(out)], check=True, capture_output=True)
+            pages = list(out.rglob("*.html"))
+            self.assertTrue(pages)
+            self.assertFalse(any(ADSENSE_TAG.search(p.read_text(encoding="utf-8")) for p in pages))
 
 
 if __name__ == "__main__":

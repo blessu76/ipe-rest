@@ -244,6 +244,31 @@ class EnglishOnlyPages(unittest.TestCase):
         self.assertNotIn("two-step", read("privacy", "en"))
         self.assertIn("<h2>10. 안전성 확보 조치</h2>", ko)
 
+    def test_upcoming_ads_revision_is_announced_and_current_text_stays(self):
+        """Announced 2026-12-25, effective 2027-01-24: the notice sits above the unchanged current text, and no ad code ships."""
+        stamp = dict((("privacy", l), STAMP[l]) for l in STAMP)
+        stamp["terms", "ko"] = STAMP["ko"].replace("v1.4", "v1.3").replace("2026-12-28", "2026-11-16")
+        stamp["terms", "en"] = STAMP["en"].replace("v1.4", "v1.3").replace("2026-12-28", "2026-11-16")
+        title = {"ko": "개정 예정 공지 — %s (%s 시행)", "en": "Upcoming change — %s (effective %s)"}
+        no_ads = {("privacy", "ko"): "현재 광고는 게재하지 않습니다", ("privacy", "en"): "we currently show no ads",
+                  ("terms", "ko"): "서비스에는 현재 광고가 게재되지 않으며", ("terms", "en"): "The Services currently show no ads"}
+        effective = '<time datetime="2027-01-24">2027-01-24</time>'
+        for (p, lang) in LEGAL:
+            src = read(p, lang)
+            m = re.search(r'<section class="notice".*?</section>\n', src, re.S)
+            self.assertIsNotNone(m, (p, lang))
+            notice, current = m.group(0), src.replace(m.group(0), "")
+            self.assertIn(title[lang] % ({"privacy": "v1.5", "terms": "v1.4"}[p], effective), notice, (p, lang))
+            self.assertIn('<time datetime="2026-12-25">2026-12-25</time>', notice, (p, lang))
+            self.assertIn('href="%s"' % LEGAL[("terms" if p == "privacy" else "privacy", lang)], notice, (p, lang))
+            self.assertIn('<p class="stamp"><span>%s</span></p>' % stamp[p, lang], current, (p, lang))
+            self.assertIn(no_ads[p, lang], current, (p, lang))
+            self.assertNotIn("2027-01-24", current, (p, lang))
+            self.assertNotRegex(src, r"adsbygoogle|pagead2", (p, lang))
+        for p, ver in (("privacy", "v1.5"), ("terms", "v1.4")):
+            chooser = (ROOT / "legal" / p / "index.html").read_text(encoding="utf-8")
+            self.assertIn("개정 예정 %s (2027-01-24 시행) / Upcoming %s (effective 2027-01-24)" % (ver, ver), chooser, p)
+
     def test_every_privacy_language_links_to_its_legal_terms(self):
         for lang in PL("privacy"):
             want = 'href="%s"' % journal_i18n.legal_href("terms", lang)

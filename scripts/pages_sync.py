@@ -35,7 +35,7 @@ def page_langs(p):
     """Languages that get /<lang>/<page>/ : all live ones, except privacy, which exists only as the ko and en legal texts."""
     return [l for l in LANGS if p != "privacy" or l in ("en", "ko")]
 LASTMOD_DEFAULT = "2026-10-22"
-LASTMOD = {"privacy": "2026-11-13", "terms": "2026-11-13"}
+LASTMOD = {"privacy": "2026-12-25", "terms": "2026-12-25"}
 # per (page, lang) overrides — the four /about/ texts below were corrected on 2026-12-24
 LASTMOD_LANG = {("about", "zh-Hant"): "2026-12-24", ("about", "th"): "2026-12-24", ("about", "vi"): "2026-12-24", ("about", "tr"): "2026-12-24"}
 LD_TYPE = {"about": "AboutPage", "contact": "ContactPage", "privacy": "WebPage", "terms": "WebPage"}
@@ -50,8 +50,8 @@ LEGAL_SRC = {("privacy", "en"): "privacy.en.html", ("privacy", "ko"): "privacy.k
 LEGAL_REWRITE = (("/en/privacy/", "/en/legal/privacy/"), ("/ko/privacy/", "/ko/legal/privacy/"), ("/en/terms/", "/en/legal/terms/"), ("/ko/terms/", "/ko/legal/terms/"))
 # each /legal/<page>/ chooser shows that page's own current version (privacy moved to v1.4 on 2026-12-28, terms is still v1.3)
 LEGAL_CHOOSER_VERSION = {
-    "privacy": "ipe() — 한국어 / English · 최초 시행 2026-07-26 (v1.0) · 현행 v1.4 (2026-12-28 시행) / First effective 2026-07-26 (v1.0) · Current v1.4 (effective 2026-12-28)",
-    "terms": "ipe() — 한국어 / English · 최초 시행 2026-07-26 (v1.0) · 현행 v1.3 (2026-11-16 시행) / First effective 2026-07-26 (v1.0) · Current v1.3 (effective 2026-11-16)",
+    "privacy": "ipe() — 한국어 / English · 최초 시행 2026-07-26 (v1.0) · 현행 v1.4 (2026-12-28 시행) / First effective 2026-07-26 (v1.0) · Current v1.4 (effective 2026-12-28) · 개정 예정 v1.5 (2027-01-24 시행) / Upcoming v1.5 (effective 2027-01-24)",
+    "terms": "ipe() — 한국어 / English · 최초 시행 2026-07-26 (v1.0) · 현행 v1.3 (2026-11-16 시행) / First effective 2026-07-26 (v1.0) · Current v1.3 (effective 2026-11-16) · 개정 예정 v1.4 (2027-01-24 시행) / Upcoming v1.4 (effective 2027-01-24)",
 }
 # old addresses -> 1-hop stubs: (path, lang, title, target)
 LEGAL_STUBS = (("privacy", "en", "Privacy policy — ipe()", "/en/legal/privacy/"), ("en/privacy", "en", "Privacy policy — ipe()", "/en/legal/privacy/"),

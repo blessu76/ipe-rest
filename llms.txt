@@ -86,6 +86,20 @@ ipe()'s debut concept album: ten ambient lo-fi tracks, "ten letters to the you w
   - ไทย [th] (AI translation): https://ipe.rest/journal/th/
   - Tiếng Việt [vi] (AI translation): https://ipe.rest/journal/vi/
   - Türkçe [tr] (AI translation): https://ipe.rest/journal/tr/
+- A description that finishes its sentence (2026-12-25): https://ipe.rest/journal/en/2026-12-25-a-description-that-finishes-its-sentence/ - Some search descriptions on ipe.rest used to break off in three dots. They now come to a full stop, and a test looks for the dots.
+  - original language: en
+  - [en] A description that finishes its sentence: https://ipe.rest/journal/en/2026-12-25-a-description-that-finishes-its-sentence/
+  - [ko] 문장을 끝맺는 설명: https://ipe.rest/journal/ko/2026-12-25-a-description-that-finishes-its-sentence/
+  - [ja] 文を最後まで言い切る説明 (AI translation): https://ipe.rest/journal/ja/2026-12-25-a-description-that-finishes-its-sentence/
+  - [zh-Hant] 把一句話說完的描述 (AI translation): https://ipe.rest/journal/zh-Hant/2026-12-25-a-description-that-finishes-its-sentence/
+  - [es] Una descripción que termina su frase (AI translation): https://ipe.rest/journal/es/2026-12-25-a-description-that-finishes-its-sentence/
+  - [pt-BR] Uma descrição que termina a frase (AI translation): https://ipe.rest/journal/pt-BR/2026-12-25-a-description-that-finishes-its-sentence/
+  - [fr] Une description qui finit sa phrase (AI translation): https://ipe.rest/journal/fr/2026-12-25-a-description-that-finishes-its-sentence/
+  - [de] Eine Beschreibung, die ihren Satz beendet (AI translation): https://ipe.rest/journal/de/2026-12-25-a-description-that-finishes-its-sentence/
+  - [id] Deskripsi yang menuntaskan kalimatnya (AI translation): https://ipe.rest/journal/id/2026-12-25-a-description-that-finishes-its-sentence/
+  - [th] คำอธิบายที่พูดจนจบประโยค (AI translation): https://ipe.rest/journal/th/2026-12-25-a-description-that-finishes-its-sentence/
+  - [vi] Một đoạn mô tả nói hết câu (AI translation): https://ipe.rest/journal/vi/2026-12-25-a-description-that-finishes-its-sentence/
+  - [tr] Cümlesini bitiren bir açıklama (AI translation): https://ipe.rest/journal/tr/2026-12-25-a-description-that-finishes-its-sentence/
 - Named once, pointed to everywhere (2026-12-24): https://ipe.rest/journal/en/2026-12-24-named-once-pointed-to-everywhere/ - Hidden data on ipe.rest describes the studio once, on the home pages. Other pages point to it by one identifier, and a test checks.
   - original language: en
   - [en] Named once, pointed to everywhere: https://ipe.rest/journal/en/2026-12-24-named-once-pointed-to-everywhere/

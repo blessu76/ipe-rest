@@ -36,6 +36,8 @@ def page_langs(p):
     return [l for l in LANGS if p != "privacy" or l in ("en", "ko")]
 LASTMOD_DEFAULT = "2026-10-22"
 LASTMOD = {"privacy": "2026-11-13", "terms": "2026-11-13"}
+# per (page, lang) overrides — the four /about/ texts below were corrected on 2026-12-24
+LASTMOD_LANG = {("about", "zh-Hant"): "2026-12-24", ("about", "th"): "2026-12-24", ("about", "vi"): "2026-12-24", ("about", "tr"): "2026-12-24"}
 LD_TYPE = {"about": "AboutPage", "contact": "ContactPage", "privacy": "WebPage", "terms": "WebPage"}
 esc = J.esc
 
@@ -259,7 +261,7 @@ def sitemap_block(data):
     out = ["  <!-- pages:start -->"]
     for p in PAGES:
         for lang in langs_of(data, p):  # the language-less shell /<page>/ is NOT listed (canonical -> /en/)
-            out += ["  <url>", "    <loc>%s</loc>" % page_url(p, lang), "    <lastmod>%s</lastmod>" % LASTMOD.get(p, LASTMOD_DEFAULT),
+            out += ["  <url>", "    <loc>%s</loc>" % page_url(p, lang), "    <lastmod>%s</lastmod>" % LASTMOD_LANG.get((p, lang), LASTMOD.get(p, LASTMOD_DEFAULT)),
                     "    <changefreq>yearly</changefreq>", "    <priority>%s</priority>" % ("0.5" if lang == "en" else "0.4")]
             out += ['    <xhtml:link rel="alternate" hreflang="%s" href="%s"/>' % (h, x) for h, x in cluster(data, p)]
             out += ["    <image:image><image:loc>%s/og-image.png</image:loc></image:image>" % SITE, "  </url>"]

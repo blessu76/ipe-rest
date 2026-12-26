@@ -6,7 +6,15 @@
     <atom:link href="https://ipe.rest/journal/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Notes from ipe(): music, design and how a small studio works. Written in English and Korean.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 17:40:00 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 17:00:00 +0900</lastBuildDate>
+    <item>
+      <title>The icon that stayed dark</title>
+      <link>https://ipe.rest/journal/en/2026-12-26-the-icon-that-stayed-dark/</link>
+      <guid isPermaLink="true">https://ipe.rest/journal/en/2026-12-26-the-icon-that-stayed-dark/</guid>
+      <pubDate>Sat, 26 Dec 2026 17:00:00 +0900</pubDate>
+      <category>studio</category>
+      <description>The ipe.rest icon for your home screen is almost black, while the light page behind it is nearly white. How the two came to differ.</description>
+    </item>
     <item>
       <title>A description that finishes its sentence</title>
       <link>https://ipe.rest/journal/en/2026-12-25-a-description-that-finishes-its-sentence/</link>

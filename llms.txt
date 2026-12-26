@@ -86,6 +86,20 @@ ipe()'s debut concept album: ten ambient lo-fi tracks, "ten letters to the you w
   - ไทย [th] (AI translation): https://ipe.rest/journal/th/
   - Tiếng Việt [vi] (AI translation): https://ipe.rest/journal/vi/
   - Türkçe [tr] (AI translation): https://ipe.rest/journal/tr/
+- The icon that stayed dark (2026-12-26): https://ipe.rest/journal/en/2026-12-26-the-icon-that-stayed-dark/ - The ipe.rest icon for your home screen is almost black, while the light page behind it is nearly white. How the two came to differ.
+  - original language: en
+  - [en] The icon that stayed dark: https://ipe.rest/journal/en/2026-12-26-the-icon-that-stayed-dark/
+  - [ko] 어두운 채로 남은 아이콘: https://ipe.rest/journal/ko/2026-12-26-the-icon-that-stayed-dark/
+  - [ja] 暗いまま残ったアイコン (AI translation): https://ipe.rest/journal/ja/2026-12-26-the-icon-that-stayed-dark/
+  - [zh-Hant] 一直保持深色的圖示 (AI translation): https://ipe.rest/journal/zh-Hant/2026-12-26-the-icon-that-stayed-dark/
+  - [es] El icono que se quedó oscuro (AI translation): https://ipe.rest/journal/es/2026-12-26-the-icon-that-stayed-dark/
+  - [pt-BR] O ícone que continuou escuro (AI translation): https://ipe.rest/journal/pt-BR/2026-12-26-the-icon-that-stayed-dark/
+  - [fr] L’icône restée sombre (AI translation): https://ipe.rest/journal/fr/2026-12-26-the-icon-that-stayed-dark/
+  - [de] Das Symbol, das dunkel blieb (AI translation): https://ipe.rest/journal/de/2026-12-26-the-icon-that-stayed-dark/
+  - [id] Ikon yang tetap gelap (AI translation): https://ipe.rest/journal/id/2026-12-26-the-icon-that-stayed-dark/
+  - [th] ไอคอนที่ยังคงเป็นสีเข้ม (AI translation): https://ipe.rest/journal/th/2026-12-26-the-icon-that-stayed-dark/
+  - [vi] Biểu tượng vẫn giữ màu tối (AI translation): https://ipe.rest/journal/vi/2026-12-26-the-icon-that-stayed-dark/
+  - [tr] Koyu kalan simge (AI translation): https://ipe.rest/journal/tr/2026-12-26-the-icon-that-stayed-dark/
 - A description that finishes its sentence (2026-12-25): https://ipe.rest/journal/en/2026-12-25-a-description-that-finishes-its-sentence/ - Some search descriptions on ipe.rest used to break off in three dots. They now come to a full stop, and a test looks for the dots.
   - original language: en
   - [en] A description that finishes its sentence: https://ipe.rest/journal/en/2026-12-25-a-description-that-finishes-its-sentence/
